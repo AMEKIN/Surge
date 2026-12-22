@@ -1,3 +1,4 @@
+# IP / ASN 条目已移至 ip/Steam.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Steam
 # ==============================
@@ -16,10 +17,14 @@ DOMAIN-SUFFIX,steam.tv
 # ==============================
 # Steam Client / Steamworks
 # ==============================
-DOMAIN,partner.steam-api.com
+DOMAIN-SUFFIX,steam-api.com
 DOMAIN-SUFFIX,steamdeck.com
+DOMAIN-SUFFIX,steamos.cloud
+DOMAIN-SUFFIX,dota2.com
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,valvesoftware.com
+DOMAIN,steamcloudsweden.blob.core.windows.net
+DOMAIN,steamugcquincy.blob.core.windows.net
 
 # ==============================
 # Steam CDN
@@ -51,25 +56,3 @@ DOMAIN,steam.cdn.on.net
 DOMAIN,steam.cdn.orcon.net.nz
 DOMAIN,steam.cdn.slingshot.co.nz
 DOMAIN,steam.cdn.webra.ru
-
-# ==============================
-# Steam China
-# ==============================
-DOMAIN-SUFFIX,steamchina.com
-DOMAIN,csgo.wmsj.cn
-DOMAIN,dota2.wmsj.cn
-DOMAIN,wmsjsteam.com
-DOMAIN,dl.steam.clngaa.com
-DOMAIN,dl.steam.ksyna.com
-DOMAIN,st.dl.bscstorage.net
-DOMAIN,st.dl.eccdnx.com
-DOMAIN,st.dl.pinyuncloud.com
-DOMAIN-SUFFIX,steamcontent.tnkjmec.com
-DOMAIN,steampowered.com.8686c.com
-DOMAIN,steamstatic.com.8686c.com
-DOMAIN,xz.pphimalayanrt.com
-
-# ==============================
-# Steam Network
-# ==============================
-IP-ASN,32590,no-resolve

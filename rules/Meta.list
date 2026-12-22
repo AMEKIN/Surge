@@ -1,3 +1,4 @@
+# IP / ASN 条目已移至 ip/Meta.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Meta / Facebook
 # ==============================
@@ -54,7 +55,6 @@ DOMAIN-SUFFIX,threads.net
 # ==============================
 # Meta Services
 # ==============================
-DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,mapillary.com
 
@@ -74,9 +74,3 @@ DOMAIN-SUFFIX,expresswifi.com
 DOMAIN-SUFFIX,freebasics.com
 DOMAIN-SUFFIX,freebasics.net
 DOMAIN-SUFFIX,internet.org
-
-# ==============================
-# Meta Network
-# ==============================
-IP-ASN,32934,no-resolve
-IP-ASN,63293,no-resolve

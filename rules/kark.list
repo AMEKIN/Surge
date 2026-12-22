@@ -1,0 +1,21 @@
+# Krak + Kraken - Surge RULE-SET
+# Updated: 2026-10-16
+# Filename kark.list and policy Kark follow the requested names.
+# DOMAIN-SUFFIX covers the domain itself and all subdomains.
+
+# Krak official site, mobile links and support:
+# https://krak.app/
+# https://support.kraken.com/articles/360001332083-kraken-s-official-mobile-apps
+# Includes m.krak.app and support.krak.app.
+DOMAIN-SUFFIX,krak.app
+
+# Kraken official website, account login, app, Pro, API, WebSocket and CDN:
+# https://support.kraken.com/articles/360001332083-kraken-s-official-mobile-apps
+# https://support.kraken.com/articles/360022326871-kraken-websocket-api-frequently-asked-questions
+# Includes id/app/pro/api/ws/ws-auth/futures/assets/assets-cms/support.kraken.com.
+DOMAIN-SUFFIX,kraken.com
+
+# Additional domain from the maintained V2Fly Kraken dataset:
+# https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/kraken
+# Community attribution; not an official exhaustive domain inventory.
+DOMAIN-SUFFIX,kraken.onl

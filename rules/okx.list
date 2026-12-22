@@ -1,0 +1,37 @@
+# OKX Exchange + Web3 Wallet | Surge RULE-SET
+# Verified: 2026-10-30
+# No policy in this file. Choose a policy on the parent RULE-SET entry.
+# DOMAIN-SUFFIX includes the root domain and all its subdomains.
+
+# Exchange, API, WebSocket, static resources and web3.okx.com wallet
+# https://www.okx.com/docs-v5/en/
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okx.ac
+DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx-dns1.com
+DOMAIN-SUFFIX,okx-dns2.com
+DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
+
+# Legacy OKEx domain compatibility
+# https://www.okx.com/zh-hans/learn/okx-cn
+DOMAIN-SUFFIX,okex.com
+
+# OKLink blockchain explorer
+# https://web3.okx.com/onchainos/dev-docs/xlayer/developer/builder-codes/integration
+DOMAIN-SUFFIX,oklink.com
+
+# Wallet asset images / chain icons; exact host, not all coinall.ltd
+# https://web3.okx.com/zh-hans/onchainos/dev-docs/market/market-signal-chains
+DOMAIN,static.coinall.ltd
+
+# X Layer network endpoints (wallet on-chain use)
+# https://web3.okx.com/onchainos/dev-docs/xlayer/developer/rpc-endpoints/rpc-endpoints
+# https://web3.okx.com/onchainos/dev-docs/xlayer/developer/websockets-endpoints/websocket-endpoints
+DOMAIN-SUFFIX,xlayer.tech
+
+# Scope: verified core domains, not an exhaustive device traffic capture.
+# Third-party dApps, WalletConnect, custom RPC and external NFT hosts
+# may require their own precise rules after inspecting request logs.
+# No shared CDN/cloud root domains, IP ranges, MITM or keyword rules.
+# Routing does not guarantee availability, regional eligibility or risk checks.

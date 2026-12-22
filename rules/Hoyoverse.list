@@ -1,0 +1,74 @@
+DOMAIN-SUFFIX,n0vadesktop.com
+
+# --- 原神国际版 (Genshin Impact Global) ---
+DOMAIN-SUFFIX,genshinimpact.com
+# 国际服历史遗留于 yuanshen.com 下的更新、调度与探针子域名（精准匹配，不误伤国服）
+DOMAIN,autopatchhk.yuanshen.com
+DOMAIN,dispatchosglobal.yuanshen.com
+DOMAIN,osasiadispatch.yuanshen.com
+DOMAIN,oseurodispatch.yuanshen.com
+DOMAIN,osusadispatch.yuanshen.com
+DOMAIN,oschtdispatch.yuanshen.com
+DOMAIN,ipv4.yuanshen.com
+
+# --- 崩坏：星穹铁道国际版 (Honkai: Star Rail Global) ---
+DOMAIN-SUFFIX,honkaistarrail.com
+DOMAIN-SUFFIX,starrails.com
+
+# --- 绝区零国际版 (Zenless Zone Zero Global) ---
+DOMAIN-SUFFIX,zenlesszonezero.com
+
+# --- 崩坏3 国际服 / 日服 (Honkai Impact 3rd Global / JP) ---
+DOMAIN-SUFFIX,honkaiimpact3.com
+DOMAIN-SUFFIX,houkai3rd.com
+
+#   prod-global-os-dp0001.hygxbgd.com
+#   prod-official-asia-dp01-outer.hygxbgd.com
+#   prod-gacha-public-os-outer.hygxbgd.com
+#   autopatchos.hygxbgd.com
+#   upload-prod-official-os.hygxbgd.com
+#   photo-prod-official-os.hygxbgd.com
+# 提示：如大版本热更希望省代理流量，可在 RULE-SET 上方加 DOMAIN,autopatchos.hygxbgd.com,DIRECT；
+#       如同时游玩国服，可加 DOMAIN,autopatchcn.hygxbgd.com,DIRECT。
+DOMAIN-SUFFIX,hygxbgd.com
+
+# --- 《星布谷地》在 hoyoverse.com 下的专属子域名（便于单独启用本文件时仍完整生效） ---
+DOMAIN,planet.hoyoverse.com
+DOMAIN,sg-hyg-api.hoyoverse.com
+DOMAIN,sg-hyg-api-static.hoyoverse.com
+DOMAIN,hyg-sdk-os.hoyoverse.com
+DOMAIN,hyg-sdk-os-static.hoyoverse.com
+DOMAIN,hyg-topup-os.hoyoverse.com
+DOMAIN,hyg-log-upload-os.hoyoverse.com
+DOMAIN,sg-downloader-api.hoyoverse.com
+
+# --- 亚服裸 IP 游戏对局网关（实测阿里云东京 AS45102，no-resolve 仅匹配裸 IP 不触发 DNS） ---
+# 本月实测捕获 26 个不同对局网关 IP，全部落在以下两个 /21 网段：
+#   43.92.80.x - 43.92.85.x（16 个） / 43.92.112.x - 43.92.117.x（10 个）
+IP-CIDR,43.92.80.0/21,no-resolve
+IP-CIDR,43.92.112.0/21,no-resolve
+# 若后续亚服网关扩展至同段其他阿里云东京节点，可按需放宽为：
+# IP-CIDR,43.92.64.0/18,no-resolve
+
+# --- 可选：实测伴随启动的第三方归因与 APM 统计（不影响游玩，按需取消注释） ---
+# DOMAIN,byn4n1.launches.appsflyersdk.com
+# DOMAIN,byn4n1.inapps.appsflyersdk.com
+# DOMAIN,byn4n1.skadsdkless.appsflyersdk.com
+# DOMAIN,byn4n1.cdn-settings.appsflyersdk.com
+# DOMAIN,byn4n1.dynamic-report-api.appsflyersdk.com
+# DOMAIN,apmplus.ap-southeast-1.volces.com
+
+# --- 历史遗留于 mihoyo.com 下的国际版接口（精准匹配，不误伤国服/米游社） ---
+DOMAIN,api-os-takumi.mihoyo.com
+DOMAIN,api-account-os.mihoyo.com
+DOMAIN,sdk-os-static.mihoyo.com
+DOMAIN,hk4e-api-os.mihoyo.com
+DOMAIN,hk4e-sdk-os.mihoyo.com
+DOMAIN,webstatic-sea.mihoyo.com
+DOMAIN,log-upload-os.mihoyo.com
+
+# 注：
+# 1. 未定事件簿国际服 (tot.hoyoverse.com)、崩坏：因缘精灵 (hna.hoyoverse.com)、
+#    HoYoPlay (hoyoplay.hoyoverse.com)、星布谷地官网 (planet.hoyoverse.com) 均已被 hoyoverse.com 覆盖。
+# 2. 国服域名（mihoyo.com / miyoushe.com / yuanshen.com / bhsr.com / bh3.com / juequling.com / themisweeps.com）
+#    有意未做泛匹配，保持走 direct.txt 直连。

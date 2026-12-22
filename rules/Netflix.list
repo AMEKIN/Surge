@@ -1,3 +1,4 @@
+# IP / ASN 条目已移至 ip/Netflix.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Netflix
 # ==============================
@@ -20,7 +21,7 @@ DOMAIN-SUFFIX,nflxvideo.net
 # ==============================
 # Netflix App / Device
 # ==============================
-DOMAIN,netflix.com.edgesuite.net
+DOMAIN-SUFFIX,netflix.com.edgesuite.net
 DOMAIN,e13252.dscg.akamaiedge.net
 DOMAIN,h-netflix.online-metrix.net
 DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
@@ -41,9 +42,3 @@ DOMAIN-KEYWORD,netflixdnstest
 DOMAIN-SUFFIX,netflixinvestor.com
 DOMAIN-SUFFIX,netflixstudios.com
 DOMAIN-SUFFIX,netflixtechblog.com
-
-# ==============================
-# Netflix Open Connect
-# ==============================
-IP-ASN,2906,no-resolve
-IP-ASN,40027,no-resolve

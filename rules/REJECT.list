@@ -2,7 +2,7 @@
 # 过时、无用登陆域名，不影响使用
 # ==============================
 DOMAIN,sdk.open.talk.gepush.com
-IP-CIDR,119.28.28.88/32
+IP-CIDR,119.28.28.88/32,no-resolve
 
 # ==============================
 # 美团：代理环境下可能请求的无公网解析诊断域名
@@ -36,8 +36,6 @@ DOMAIN,lazy.rayjump.com
 DOMAIN,check.rayjump.com
 DOMAIN,d1tru86qrby720.cloudfront.net
 
-# Pixiv Liftoff 广告曝光 / 回传
-DOMAIN,impression-east.liftoff.io
 # Pixiv Mintegral 广告 SDK 观测上报
 DOMAIN,observe-tcp.mintegral.net
 
@@ -56,12 +54,12 @@ DOMAIN,ssl.google-analytics.com
 # ==============================
 # QQ 实际命中：疑似失效的裸 IP 后台请求
 # ==============================
-IP-CIDR,120.233.51.141/32
+IP-CIDR,120.233.51.141/32,no-resolve
 
 # ==============================
 # 减少Telegram 转圈
 # ==============================
-IP-CIDR,95.161.76.100/31
+IP-CIDR,95.161.76.100/31,no-resolve
 
 # ==============================
 # 友盟+移动统计 / 日志上报

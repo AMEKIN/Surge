@@ -7,9 +7,13 @@ DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,github.community
 DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,github.blog
+DOMAIN-SUFFIX,ghe.com
+DOMAIN-SUFFIX,gh.io
+DOMAIN-SUFFIX,github.ai
+DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,githubsupport.com
 
 # ==============================
 # GitHub Content / Release
@@ -40,3 +44,15 @@ DOMAIN-SUFFIX,githubuniverse.com
 # ==============================
 DOMAIN-SUFFIX,npmjs.com
 DOMAIN-SUFFIX,npmjs.org
+
+# 2026-10-15：公开规则审计后的精选增量
+# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
+DOMAIN-SUFFIX,dependabot.com
+DOMAIN-SUFFIX,octocaptcha.com
+DOMAIN,github-api.arkoselabs.com
+DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
+DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
+DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
+DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
+DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net

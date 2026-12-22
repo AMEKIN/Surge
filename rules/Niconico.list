@@ -4,11 +4,11 @@
 DOMAIN-SUFFIX,nicovideo.jp
 DOMAIN-SUFFIX,niconico.com
 DOMAIN-SUFFIX,nico.ms
+DOMAIN-SUFFIX,nico
 
 # ==============================
 # Niconico Streaming / CDN
 # ==============================
-DOMAIN-SUFFIX,dmc.nico
 DOMAIN-SUFFIX,nimg.jp
 DOMAIN-SUFFIX,simg.jp
 DOMAIN-SUFFIX,smilevideo.jp

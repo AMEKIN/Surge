@@ -1,0 +1,49 @@
+# Bybit - Surge RULE-SET
+# Updated: 2026-10-16
+# DOMAIN-SUFFIX includes each domain and all subdomains (web, app, API, WebSocket, CDN).
+# Shared services use exact DOMAIN entries to avoid routing unrelated traffic.
+
+# Main site, alternative API and static assets; official references:
+# https://bybit-exchange.github.io/docs/v5/guide
+# https://www.bybit.com/en/learn
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,bycsi.com
+
+# App/CDN/alternate domains from the maintained V2Fly Bybit dataset:
+# https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit
+# Community-maintained attribution; not an official exhaustive allowlist.
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapis.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit.cloud
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bycbe.com
+DOMAIN-SUFFIX,byd3c3.com
+DOMAIN-SUFFIX,bymj.io
+DOMAIN,bybit-exchange.github.io
+DOMAIN,bybit.ada.support
+
+# Regional endpoints documented in the official API integration guide:
+# https://bybit-exchange.github.io/docs/v5/guide
+DOMAIN-SUFFIX,bybit.ae
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.id
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.tr
+DOMAIN-SUFFIX,bybitgeorgia.ge
+DOMAIN,api.manepa.jp
+DOMAIN,api-testnet.manepa.jp
+DOMAIN,api.spark-fintech.com
+DOMAIN,api-testnet.spark-fintech.com
+
+# Official help center alternate site:
+# https://www.bybit.global/en/help-center/article/?id=000001641&language=en_US
+DOMAIN-SUFFIX,bybit.global
+
+# Dedicated Bybit infrastructure documented by the official broker API:
+# https://bybit-exchange.github.io/docs/v5/broker/api-broker/whitelist-ip
+DOMAIN-SUFFIX,bybit-aws.com

@@ -1,3 +1,4 @@
+# IP / ASN 条目已移至 ip/Telegram.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Telegram
 # ==============================
@@ -22,23 +23,9 @@ DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,te.legra.ph
+DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,telesco.pe
-
-# ==============================
-# Telegram Network
-# ==============================
-IP-CIDR,91.105.192.0/23,no-resolve
-IP-CIDR,91.108.4.0/22,no-resolve
-IP-CIDR,91.108.8.0/22,no-resolve
-IP-CIDR,91.108.12.0/22,no-resolve
-IP-CIDR,91.108.16.0/22,no-resolve
-IP-CIDR,91.108.20.0/22,no-resolve
-IP-CIDR,91.108.56.0/22,no-resolve
-IP-CIDR,149.154.160.0/20,no-resolve
-IP-CIDR,185.76.151.0/24,no-resolve
-
-# ==============================
-# Telegram Observed Endpoint
-# ==============================
-IP-CIDR,194.221.250.0/24,no-resolve
+DOMAIN-SUFFIX,telega.one
+DOMAIN-SUFFIX,ton.org
+DOMAIN-SUFFIX,toncenter.com
+DOMAIN-SUFFIX,usercontent.dev

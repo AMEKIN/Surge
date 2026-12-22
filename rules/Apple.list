@@ -1,28 +1,16 @@
+# IP / ASN 条目已移至 ip/Apple.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Apple
 # ==============================
 DOMAIN,edge.apple
 DOMAIN,appletvapp.apple
 DOMAIN-SUFFIX,apple.com
-DOMAIN-SUFFIX,apple.com.cn
-DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,safebrowsing.apple
-
-# Apple 2026-10-9 更新 Telegram 通知推送
-DOMAIN-SUFFIX,push.apple.com
-DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,apple.com.edgekey.net
-IP-CIDR,17.249.0.0/16,no-resolve
-IP-CIDR,17.252.0.0/16,no-resolve
-IP-CIDR,17.57.144.0/22,no-resolve
-IP-CIDR,17.188.128.0/18,no-resolve
-IP-CIDR,17.188.20.0/23,no-resolve
 
 # iCloud
 DOMAIN-SUFFIX,icloud.com
-DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,icloud-content.com
-DOMAIN-SUFFIX,icloud-content.com.cn
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-livephotoskit.com
 DOMAIN-SUFFIX,cdn-apple.com
@@ -34,8 +22,12 @@ DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,appsto.re
 DOMAIN-SUFFIX,itun.es
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,organicfruitapps.com
 
 # Apple Services
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,axm-usercontent-apple.com
 DOMAIN-SUFFIX,apple.news
@@ -48,19 +40,8 @@ DOMAIN-SUFFIX,mac.com
 # Apple External Services
 DOMAIN,apple-events.akamaized.net
 DOMAIN,p-events-delivery.akamaized.net
-DOMAIN,lookup-api.apple.com.edgekey.net
 DOMAIN,appldnld.apple.com.edgesuite.net
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,beatselectronicsllc.tt.omtrdc.net
 DOMAIN,e16991.b.akamaiedge.net
-
-# Apple Certificate
-DOMAIN,crl3.digicert.com
-DOMAIN,crl4.digicert.com
-DOMAIN,ocsp.digicert.com
-DOMAIN,ocsp.digicert.cn
-
-# Apple 边缘节点
-IP-CIDR,17.253.86.0/23,no-resolve
-IP-CIDR,17.253.150.10/32,no-resolve

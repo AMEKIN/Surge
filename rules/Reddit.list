@@ -16,3 +16,6 @@ DOMAIN,reddit.zendesk.com
 DOMAIN-SUFFIX,redditinc.com
 DOMAIN-SUFFIX,redditforcommunity.com
 DOMAIN-SUFFIX,redditblog.com
+DOMAIN-SUFFIX,reddit.map.fastly.net
+DOMAIN-SUFFIX,reddit.app.link
+DOMAIN-SUFFIX,redditstatus.com

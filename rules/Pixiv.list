@@ -1,7 +1,7 @@
 # ==============================
 # Pixiv
 # ==============================
-DOMAIN,a.pixiv.org
+DOMAIN-SUFFIX,pixiv.org
 DOMAIN-SUFFIX,pixiv.net
 DOMAIN-SUFFIX,pximg.net
 DOMAIN-SUFFIX,pixiv.co.jp
@@ -27,3 +27,8 @@ DOMAIN,inside.pixiv.blog
 # ==============================
 DOMAIN,p16-sign-sg.tiktokcdn.com
 DOMAIN,p16-common-sign.tiktokcdn.com
+
+# 2026-10-15：公开规则审计后的精选增量
+# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
+DOMAIN-SUFFIX,pixiv.help
+DOMAIN-SUFFIX,pixiv-recommend.net

@@ -1,3 +1,4 @@
+# IP / ASN 条目已移至 ip/Twitch.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Twitch
 # ==============================
@@ -8,8 +9,4 @@ DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,live-video.net
-
-# ==============================
-# Twitch Network
-# ==============================
-IP-ASN,46489,no-resolve
+DOMAIN-SUFFIX,twitchcon.com

@@ -35,3 +35,8 @@ DOMAIN-SUFFIX,discord.dev
 DOMAIN-SUFFIX,discord.design
 DOMAIN-SUFFIX,discord.store
 DOMAIN-SUFFIX,discordmerch.com
+
+# 2026-10-15：公开规则审计后的精选增量
+# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
+DOMAIN-SUFFIX,discord.tools
+DOMAIN-SUFFIX,discordpartygames.com

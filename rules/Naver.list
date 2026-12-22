@@ -14,3 +14,8 @@ DOMAIN-SUFFIX,pstatic.net
 
 # 全球版 WEBTOON 是独立服务体系。
 DOMAIN-SUFFIX,webtoons.com
+
+# 2026-10-15：公开规则审计后的精选增量
+# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
+DOMAIN-SUFFIX,naver.me
+DOMAIN-SUFFIX,navercorp.com
