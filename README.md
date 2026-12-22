@@ -7,7 +7,7 @@
 
 | 目录 | 说明 |
 | --- | --- |
-| [`profiles/`](./profiles/README.md) | 开箱即用的 Surge iOS / macOS 默认独立配置（日常分流、策略组、已脱敏，不含游戏规则） |
+| [`profiles/`](./profiles/README.md) | Surge iOS / macOS 默认配置模板（独立配置、内置日常策略组与分流规则） |
 | [`rules/`](./rules/README.md) | 常用服务分流规则（`RULE-SET` / `DOMAIN-SET`）、`rules/ip/` 裸 IP/ASN 兜底规则、以及自玩手游规则 |
 | [`icons/`](./icons/icons.json) | 50 个 App 官方图标（统一 512×512 PNG）及 Surge 图标合集订阅清单 `icons.json` |
 | [`modules/`](./modules/README.md) | 7 个 Surge 面板与监控 `.sgmodule` 模块 |
@@ -64,7 +64,7 @@
 
 ## 四、默认配置模板（`profiles/`）
 
-适合新人直接导入日常使用的 Surge 独立默认配置（已完成隐私与密钥脱敏，内置日常策略组与本仓库 GitHub Raw 分流规则，不含游戏分流规则），导入后只需在 `[Proxy Group]` 的 `订阅源` 中填入自己的订阅链接即可使用。详细说明见 [`profiles/README.md`](./profiles/README.md)。
+提供适用于 Surge iOS / macOS 的独立默认配置模板，内置常用策略组与本仓库 GitHub Raw 日常分流规则，导入后在 `[Proxy Group]` 的 `订阅源` 中填入订阅链接即可使用。详细说明见 [`profiles/README.md`](./profiles/README.md)。
 
 | 平台 | 配置文件 | 直接导入 / Raw 链接 |
 | --- | --- | --- |
