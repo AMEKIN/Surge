@@ -1,8 +1,9 @@
 {
   "name": "APP官方iCON合集",
   "description": "收集自用的图标库，自用于Surge，其他平台还没用过不确定能否通用，图标尺寸为 512x512",
-  "icons": [ 
-    {  "name": "GoogleGemini.png",
+  "icons": [
+    {
+      "name": "GoogleGemini.png",
       "url": "https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/icons/GoogleGemini.png"
     },
     {
@@ -150,8 +151,8 @@
       "url": "https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/icons/MetaHorizon.png"
     },
     {
-      "name": "DominosPizza.png",
-      "url": "https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/icons/DominosPizza.png"
+      "name": "DominosPizzaUSA.png",
+      "url": "https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/icons/DominosPizzaUSA.png"
     },
     {
       "name": "Termius.png",
@@ -200,6 +201,6 @@
     {
       "name": "OKX.png",
       "url": "https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/icons/OKX.png"
-    },
-         ]
+    }
+  ]
 }
