@@ -11,8 +11,8 @@ const REQUEST_TIMEOUT = 3;
 const WATCHDOG_MS = 10000;
 
 // 与 [General] 中 proxy-test-url 保持一致。
-// 该目标测得的是“当前出口到最近 Cloudflare 边缘”的 HTTP 往返时间。
-const QUALITY_TEST_URL = "http://cp.cloudflare.com/generate_204";
+// 该目标测得的是“当前出口到 Google generate_204”的 HTTP 往返时间。
+const QUALITY_TEST_URL = "http://www.gstatic.com/generate_204";
 
 const PREFERRED_KEYWORDS = [
   "代理", "Proxy", "PROXY", "节点", "手动", "选择", "故障", "转移",
