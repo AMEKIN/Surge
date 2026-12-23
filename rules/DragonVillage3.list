@@ -1,7 +1,15 @@
-# Dragon Village 3
-DOMAIN,dv3-kr.highbrow-inc.com
-DOMAIN,d2b2kjexol9gnd.cloudfront.net
-DOMAIN,aas.withhive.com
-DOMAIN-SUFFIX,airbridge.io
-DOMAIN-SUFFIX,withhive.com
+# ==============================
+# Dragon Village 3（手游专项）
+# ==============================
+# 类型: RULE-SET
+# 策略: Game
+# 说明: 自玩手游专项抓包规则；已清理被父级后缀覆盖的 dv3-kr.highbrow-inc.com 与 aas.withhive.com
+# 更新: 2026-12-23
+
+# --- 游戏核心与账号平台 ---
 DOMAIN-SUFFIX,highbrow-inc.com
+DOMAIN-SUFFIX,withhive.com
+DOMAIN,d2b2kjexol9gnd.cloudfront.net
+
+# --- 归因分析 SDK ---
+DOMAIN-SUFFIX,airbridge.io

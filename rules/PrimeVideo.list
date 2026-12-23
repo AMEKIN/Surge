@@ -1,49 +1,48 @@
 # ==============================
-# Prime Video
+# Amazon Prime Video（留档）
 # ==============================
+# 类型: RULE-SET
+# 策略: Netflix
+# 说明: 覆盖 Prime Video 主站、专用分发网络及播放鉴权接口；若与 Amazon.list（DIRECT）混用须置于其上方
+#       已移除 6 条被 primevideo.com 覆盖的冗余子域，并补充官方后缀与精确媒体域
+# 更新: 2026-12-23
 
-# ==============================
-# Prime Video 主站与页面资源
-# ==============================
+# --- 主站与官方后缀 ---
 DOMAIN-SUFFIX,primevideo.com
-DOMAIN-SUFFIX,prime-video.com
 DOMAIN-SUFFIX,amazonvideo.com
 DOMAIN-SUFFIX,amazonprimevideo.com
 DOMAIN-SUFFIX,amazonprimevideos.com
+DOMAIN-SUFFIX,amazonvideo.cc
+DOMAIN-SUFFIX,prime-video.com
+DOMAIN-SUFFIX,primevideo.cc
+DOMAIN-SUFFIX,primevideo.info
+DOMAIN-SUFFIX,primevideo.org
+DOMAIN-SUFFIX,primevideo.tv
 
-# ==============================
-# Prime Video 专用内容分发
-# ==============================
+# --- 专用内容分发与静态资源 ---
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,pv-cdn.net
+DOMAIN,avodmp4s3ww-a.akamaihd.net
+DOMAIN,images-eu.ssl-images-amazon.com
+DOMAIN,images-fe.ssl-images-amazon.com
+DOMAIN,images-na.ssl-images-amazon.com
+DOMAIN,static.siege-amazon.com
 
-# ==============================
-# Prime Video 播放控制 / 鉴权 / DRM API
-# ==============================
-DOMAIN,atv-ps.amazon.com
-DOMAIN,atv-ps.amazon.co.uk
-DOMAIN,atv-ps-eu.amazon.com
-DOMAIN,atv-ps-fe.amazon.com
-DOMAIN,atv-ps.primevideo.com
-DOMAIN,atv-ps-eu.primevideo.com
-DOMAIN,atv-ps-fe.primevideo.com
-DOMAIN,atv-ext.amazon.com
-DOMAIN,atv-ext.amazon.co.uk
+# --- 播放控制、鉴权与 DRM 接口（Amazon 域下精确匹配） ---
+# atv-*.primevideo.com 已由上方 DOMAIN-SUFFIX,primevideo.com 覆盖
 DOMAIN,atv-ext-eu.amazon.com
 DOMAIN,atv-ext-fe.amazon.com
-DOMAIN,atv-ext.primevideo.com
-DOMAIN,atv-ext-eu.primevideo.com
-DOMAIN,atv-ext-fe.primevideo.com
+DOMAIN,atv-ext.amazon.co.uk
+DOMAIN,atv-ext.amazon.com
+DOMAIN,atv-ps-eu.amazon.com
+DOMAIN,atv-ps-fe.amazon.com
+DOMAIN,atv-ps.amazon.co.uk
+DOMAIN,atv-ps.amazon.com
+DOMAIN,msh.amazon.co.uk
 
-# ==============================
-# Prime Video 广告支持内容 / Freevee 相关媒体分发
-# ==============================
-DOMAIN,avodmp4s3ww-a.akamaihd.net
-
-# ==============================
-# 以下共享基础设施刻意不加入 
-# ==============================
+# --- 刻意排除的共享基础设施 ---
+# 以下共享云与 CDN 根域名刻意不加入：
 # DOMAIN-SUFFIX,amazonaws.com
 # DOMAIN-SUFFIX,cloudfront.net
 # DOMAIN-SUFFIX,akamaihd.net

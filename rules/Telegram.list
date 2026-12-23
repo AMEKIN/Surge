@@ -1,31 +1,34 @@
-# IP / ASN 条目已移至 ip/Telegram.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Telegram
 # ==============================
+# 类型: RULE-SET
+# 策略: Telegram
+# 关联: ip/Telegram.list
+# 更新: 2026-12-23
+
+# --- Telegram 核心与短链 ---
 DOMAIN-SUFFIX,telegram.org
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,telegram.me
+DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telegram.dog
 DOMAIN-SUFFIX,telegram.space
-DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,tx.me
 
-# ==============================
-# Telegram Content / Services
-# ==============================
+# --- 媒体 CDN、Telegraph 与生态服务 ---
 DOMAIN-SUFFIX,cdn-telegram.org
-DOMAIN-SUFFIX,telegram-cdn.org
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,graph.org
+DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,stel.com
-DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,legra.ph
-DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,telega.one
+DOMAIN-SUFFIX,telegra.ph
+DOMAIN-SUFFIX,telegram-cdn.org
+DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toncenter.com
 DOMAIN-SUFFIX,usercontent.dev

@@ -1,34 +1,27 @@
 # ==============================
 # Pixiv
 # ==============================
-DOMAIN-SUFFIX,pixiv.org
+# 类型: RULE-SET
+# 策略: Abroad
+# 说明: 已移出原文件中非 Pixiv 业务的 tiktokcdn.com 条目
+# 更新: 2026-12-23
+
+# --- Pixiv 核心 ---
 DOMAIN-SUFFIX,pixiv.net
 DOMAIN-SUFFIX,pximg.net
+DOMAIN-SUFFIX,pixiv.org
+DOMAIN-SUFFIX,pixiv-recommend.net
 DOMAIN-SUFFIX,pixiv.co.jp
+DOMAIN-SUFFIX,pixiv.help
 DOMAIN-SUFFIX,pixiv.me
 
-# ==============================
-# Pixiv Creator Services
-# ==============================
-DOMAIN-SUFFIX,fanbox.cc
+# --- 创作者与周边服务 ---
 DOMAIN-SUFFIX,booth.pm
-DOMAIN-SUFFIX,vroid.com
+DOMAIN-SUFFIX,fanbox.cc
 DOMAIN-SUFFIX,pixivision.net
-DOMAIN,pastela.app
+DOMAIN-SUFFIX,vroid.com
 DOMAIN,palcy.jp
+DOMAIN,pastela.app
 
-# ==============================
-# Pixiv Corporate / Media
-# ==============================
+# --- 企业与官方博客 ---
 DOMAIN,inside.pixiv.blog
-
-# ==============================
-# TikTok / ByteDance CDN 素材
-# ==============================
-DOMAIN,p16-sign-sg.tiktokcdn.com
-DOMAIN,p16-common-sign.tiktokcdn.com
-
-# 2026-10-15：公开规则审计后的精选增量
-# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
-DOMAIN-SUFFIX,pixiv.help
-DOMAIN-SUFFIX,pixiv-recommend.net

@@ -1,9 +1,20 @@
-# ===== ネコぱら セカイコネクト =====
-DOMAIN-SUFFIX,goodsmilegame.com
+# ==============================
+# ネコぱら セカイコネクト（手游专项）
+# ==============================
+# 类型: RULE-SET
+# 策略: Game
+# 说明: 自玩手游专项抓包规则：ネコぱら セカイコネクト
+#       注意：包含 googleapis.com 以满足独立启用时游戏接口需求，与主力规则混用时建议置于 Google.list 之后或按需剔除
+# 更新: 2026-12-23
+
+# --- 游戏核心与发行商 ---
 DOMAIN-SUFFIX,nekoconne-game.com
-DOMAIN-SUFFIX,adfurikun.jp
-DOMAIN-SUFFIX,i18n-pglstatp.com
-DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,goodsmilegame.com
+DOMAIN-KEYWORD,goodsmile
 DOMAIN-KEYWORD,nekoconne
 DOMAIN-KEYWORD,nekopara
-DOMAIN-KEYWORD,goodsmile
+
+# --- 广告与平台依赖 ---
+DOMAIN-SUFFIX,adfurikun.jp
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,i18n-pglstatp.com

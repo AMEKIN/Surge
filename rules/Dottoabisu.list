@@ -1,6 +1,16 @@
-# ドットアビス
+# ==============================
+# ドットアビス（手游专项）
+# ==============================
+# 类型: RULE-SET
+# 策略: Game
+# 说明: 自玩手游专项抓包规则：ドットアビス
+# 更新: 2026-12-23
+
+# --- 游戏核心服务 ---
 DOMAIN-SUFFIX,dmmgames.com
-DOMAIN,userreporting.cloud.unity3d.com
+
+# --- Unity 认证、上报与归因 SDK ---
+DOMAIN,analytics.adjust.io
 DOMAIN,perf-events.cloud.unity3d.com
 DOMAIN,player-auth.services.api.unity.com
-DOMAIN,analytics.adjust.io
+DOMAIN,userreporting.cloud.unity3d.com

@@ -1,191 +1,169 @@
 # ==============================
-# ChatGPT / OpenAI
+# AI 服务合集
 # ==============================
+# 类型: RULE-SET
+# 策略: AI
+# 说明: 覆盖主流海外 AI 对话、开发工具与模型接口；位于大型平台规则之前，确保 AI 子域优先走 AI 策略
+# 更新: 2026-12-23
 
-# 登录、人机验证、资源与后端
-DOMAIN,openai-api.arkoselabs.com
-DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicomproductionae4b.blob.core.windows.net
-DOMAIN,production-openaicom-storage.azureedge.net
-DOMAIN,openaiassets.blob.core.windows.net
-
-# ChatGPT 主站、API、静态资源、附件
-DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,chat.com
+# --- ChatGPT / OpenAI ---
+DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
-DOMAIN-SUFFIX,sora.com
-
-# 语音模式 / 实时通话
-DOMAIN-SUFFIX,chatgpt.livekit.cloud
-DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,openaifoundation.org
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN,openai-api.arkoselabs.com
+DOMAIN,openaiassets.blob.core.windows.net
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN-WILDCARD,chatgpt-async-webps-prod-*.webpubsub.azure.com
 
-
-# ==============================
-# Gemini / Google AI
-# ==============================
-
-# Gemini 网页与 App
-DOMAIN,gemini.google.com
-DOMAIN,bard.google.com
-DOMAIN,aistudio.google.com
-DOMAIN,ai.google.dev
-DOMAIN,makersuite.google.com
+# --- Gemini / Google AI / Antigravity ---
 DOMAIN-SUFFIX,gemini.google
-DOMAIN-SUFFIX,gemini.gstatic.com
-DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,gemma.ai
-DOMAIN-SUFFIX,notebook.google
-DOMAIN-SUFFIX,notebook.google.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
-DOMAIN-SUFFIX,flow.google
-DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
-DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,stitch.withgoogle.com
-
-# Gemini API / AI Studio / Antigravity 后端
-DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,gemini.google.com
+DOMAIN,aistudio.google.com
+DOMAIN,ai.google.dev
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
-DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
-DOMAIN,generativelanguage.googleapis.com
-DOMAIN,generativelanguage-pa.googleapis.com
-DOMAIN,proactivebackend-pa.googleapis.com
-DOMAIN,geller-pa.googleapis.com
-DOMAIN,robinfrontend-pa.googleapis.com
-DOMAIN,geminiweb-pa.clients.google.com
-DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
+DOMAIN,bard.google.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,colab.research.google.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,gemini-api-docs-mcp.dev
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,generativelanguage-pa.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,labstailwind.pa.googleapis.com
+DOMAIN,makersuite.google.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
-DOMAIN,labstailwind.pa.googleapis.com
-DOMAIN,aisandbox-pa.googleapis.com
-DOMAIN,aicode.googleapis.com
-DOMAIN,aida.googleapis.com
-DOMAIN,antigravity-pa.googleapis.com
-DOMAIN,antigravity.googleapis.com
-DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 
-# 仅在使用 Google Colab 时保留
-DOMAIN,colab.research.google.com
-
-
-# ==============================
-# Microsoft Copilot
-# ==============================
-
-# Copilot 主服务
-DOMAIN-SUFFIX,copilot.microsoft.com
-DOMAIN,sydney.bing.com
-DOMAIN,services.bingapis.com
-DOMAIN-SUFFIX,edgeservices.bing.com
-DOMAIN,gateway.bingviz.microsoft.net
-DOMAIN,gateway.bingviz.microsoftapp.net
-
-# Copilot App 资源与接口
-DOMAIN-SUFFIX,api.microsoftapp.net
-
-
-# ==============================
-# Apple Intelligence / Siri / Private Cloud Compute
-# ==============================
-
-DOMAIN,guzzoni.apple.com
-DOMAIN-SUFFIX,smoot.apple.com
-
-# Private Cloud Compute
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,cp4.cloudflare.com
-
-# Apple Intelligence Extensions
-DOMAIN,apple-relay.apple.com
-DOMAIN,apple-relay.mask.apple-dns.net
-DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
-
-# ============================================================
-# Claude / Anthropic
-# ============================================================
-
-# Anthropic 核心
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,anthropic.team
-DOMAIN-SUFFIX,ant.dev
-DOMAIN-SUFFIX,antspace.dev
-
-# Claude Web / App / Desktop / Claude Code
-DOMAIN-SUFFIX,clau.de
+# --- Claude / Anthropic ---
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claude.dev
 DOMAIN-SUFFIX,claude.new
 DOMAIN-SUFFIX,claude.site
-DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
-
-# Artifacts / 文件预览 / MCP / 静态资源
 DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,claudemcpcontent.com
-DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 
+# --- Microsoft Copilot ---
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,api.microsoftapp.net
+DOMAIN-SUFFIX,edgeservices.bing.com
+DOMAIN,gateway.bingviz.microsoft.net
+DOMAIN,gateway.bingviz.microsoftapp.net
+DOMAIN,services.bingapis.com
+DOMAIN,sydney.bing.com
 
-# ==============================
-# Grok / xAI
-# ==============================
+# --- Apple Intelligence / Siri / Private Cloud Compute ---
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,cp4.cloudflare.com
+DOMAIN,guzzoni.apple.com
+
+# --- Grok / xAI ---
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
 
-
-# ==============================
-# Meta AI / Meta Muse
-# ==============================
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,metaaivm.com
+# --- Meta AI ---
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
 DOMAIN,nest-static.fbcdn.net
 DOMAIN,shortwave.facebook.com
 
-
-# ==============================
-# Perplexity / Cursor / OpenRouter / Poe
-# ==============================
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN-SUFFIX,pplx.ai
+# --- Perplexity / Cursor / OpenRouter / Poe / Hugging Face ---
+DOMAIN-SUFFIX,cursor-cdn.com
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com

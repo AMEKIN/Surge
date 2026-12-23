@@ -1,76 +1,61 @@
-# IP / ASN 条目已移至 ip/Meta.list，由 Common.conf 在域名规则之后引用。
 # ==============================
-# Meta / Facebook
+# Meta / Facebook / Instagram / WhatsApp
 # ==============================
-DOMAIN-SUFFIX,aboutfacebook.com
-DOMAIN-SUFFIX,fb.com
-DOMAIN-SUFFIX,fb.me
-DOMAIN-SUFFIX,fb.gg
-DOMAIN-SUFFIX,fb.watch
+# 类型: RULE-SET
+# 策略: Meta
+# 关联: ip/Meta.list
+# 更新: 2026-12-23
+
+# --- Meta / Facebook 核心 ---
 DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,facebookmail.com
-DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
 DOMAIN-SUFFIX,fbsbx.com
 
-# ==============================
-# Meta Ads / Measurement
-# ==============================
-DOMAIN-SUFFIX,atdmt.com
-DOMAIN-SUFFIX,atdmt2.com
-DOMAIN-SUFFIX,atlasdmt.com
-
-# ==============================
-# Instagram
-# ==============================
+# --- Instagram ---
+DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,instagr.am
-DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,oninstagram.com
 
-# ==============================
-# Messenger
-# ==============================
-DOMAIN-SUFFIX,m.me
+# --- Messenger ---
 DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
 
-# ==============================
-# WhatsApp
-# ==============================
-DOMAIN-SUFFIX,meta.vc
-DOMAIN-SUFFIX,wa.me
-DOMAIN-SUFFIX,whatsapp.biz
+# --- WhatsApp ---
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,meta.vc
+DOMAIN-SUFFIX,whatsapp.biz
 DOMAIN-SUFFIX,whatsappbusiness.com
 
-# ==============================
-# Threads
-# ==============================
-DOMAIN-SUFFIX,threads.com
+# --- Threads ---
 DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
 
-# ==============================
-# Meta Services
-# ==============================
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,mapillary.com
-
-# ==============================
-# Meta Quest / Reality Labs
-# ==============================
-DOMAIN-SUFFIX,getsupernatural.com
-DOMAIN-SUFFIX,ocul.us
+# --- Meta Quest / Reality Labs ---
 DOMAIN-SUFFIX,oculus.com
 DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,getsupernatural.com
+DOMAIN-SUFFIX,ocul.us
 DOMAIN-SUFFIX,oculusvr.com
 
-# ==============================
-# Meta Connectivity
-# ==============================
+# --- 广告、地图与网络连接服务 ---
+DOMAIN-SUFFIX,atdmt.com
+DOMAIN-SUFFIX,atdmt2.com
+DOMAIN-SUFFIX,atlasdmt.com
 DOMAIN-SUFFIX,expresswifi.com
 DOMAIN-SUFFIX,freebasics.com
 DOMAIN-SUFFIX,freebasics.net
 DOMAIN-SUFFIX,internet.org
+DOMAIN-SUFFIX,mapillary.com

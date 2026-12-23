@@ -1,7 +1,17 @@
-# ドラゴンクエストスマッシュグロウ ドラクエローグライトRPG
-DOMAIN,ep7.facebook.com
-DOMAIN-SUFFIX,mobile.gameguard.jp
+# ==============================
+# ドラゴンクエストスマッシュグロウ（手游专项）
+# ==============================
+# 类型: RULE-SET
+# 策略: Game
+# 说明: 自玩手游专项抓包规则：ドラゴンクエストスマッシュグロウ ドラクエローグライトRPG
+# 更新: 2026-12-23
+
+# --- 游戏核心与反作弊 ---
 DOMAIN-SUFFIX,api.jp.smgr.klabgames.net
-DOMAIN-SUFFIX,unityads.unity3d.com
-DOMAIN-SUFFIX,mediation.unity3d.com
+DOMAIN-SUFFIX,mobile.gameguard.jp
+
+# --- 第三方广告与登录 SDK ---
 DOMAIN-SUFFIX,iads.unity3d.com
+DOMAIN-SUFFIX,mediation.unity3d.com
+DOMAIN-SUFFIX,unityads.unity3d.com
+DOMAIN,ep7.facebook.com

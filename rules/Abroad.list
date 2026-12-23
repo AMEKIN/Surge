@@ -1,17 +1,21 @@
 # ==============================
-# 通用代理规则
+# 通用海外服务
 # ==============================
-DOMAIN,ocsp.godaddy.com
-DOMAIN,formulae.brew.sh
-DOMAIN-SUFFIX,hcaptcha.com
+# 类型: RULE-SET
+# 策略: Abroad
+# 说明: 未单独建表的常用海外站点、工具与社区补充规则
+# 更新: 2026-12-23
+
+# --- 通用工具与验证服务 ---
+DOMAIN-SUFFIX,brew.sh
 DOMAIN-SUFFIX,goodreads.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,ocsp.godaddy.com
 
-# ==============================
-# Nodeseek论坛
-# ==============================
+# --- NodeSeek 论坛与图床 ---
 DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,nodeimage.com
+DOMAIN-SUFFIX,nodeseek.org
 
-# ==============================
-# Surge官网
-# ==============================
+# --- Surge 官网 ---
 DOMAIN-SUFFIX,nssurge.com

@@ -1,42 +1,37 @@
 # ==============================
 # Discord
 # ==============================
+# 类型: RULE-SET
+# 策略: Abroad
+# 更新: 2026-12-23
 
+# --- Discord 核心与短链 ---
 DOMAIN-SUFFIX,discord.com
 DOMAIN-SUFFIX,discord.gg
-DOMAIN-SUFFIX,discord.co
 DOMAIN-SUFFIX,dis.gd
+DOMAIN-SUFFIX,discord.co
 
-# ==============================
-# Discord API / Gateway / CDN
-# ==============================
+# --- API / Gateway / CDN ---
 DOMAIN-SUFFIX,discordapp.com
 DOMAIN-SUFFIX,discordapp.net
-DOMAIN-SUFFIX,discordcdn.com
 DOMAIN-SUFFIX,discord.media
+DOMAIN-SUFFIX,discordcdn.com
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 
-# ==============================
-# Discord Activities
-# ==============================
-DOMAIN-SUFFIX,discordsays.com
+# --- Discord Activities ---
 DOMAIN-SUFFIX,discord-activities.com
 DOMAIN-SUFFIX,discordactivities.com
+DOMAIN-SUFFIX,discordpartygames.com
+DOMAIN-SUFFIX,discordsays.com
 
-# ==============================
-# Discord Services
-# ==============================
-DOMAIN,discordapp.page.link
-DOMAIN-SUFFIX,discord.new
+# --- 礼品、开发者与周边服务 ---
+DOMAIN-SUFFIX,discord.design
+DOMAIN-SUFFIX,discord.dev
 DOMAIN-SUFFIX,discord.gift
 DOMAIN-SUFFIX,discord.gifts
-DOMAIN-SUFFIX,discordstatus.com
-DOMAIN-SUFFIX,discord.dev
-DOMAIN-SUFFIX,discord.design
+DOMAIN-SUFFIX,discord.new
 DOMAIN-SUFFIX,discord.store
-DOMAIN-SUFFIX,discordmerch.com
-
-# 2026-10-15：公开规则审计后的精选增量
-# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
 DOMAIN-SUFFIX,discord.tools
-DOMAIN-SUFFIX,discordpartygames.com
+DOMAIN-SUFFIX,discordmerch.com
+DOMAIN-SUFFIX,discordstatus.com
+DOMAIN,discordapp.page.link

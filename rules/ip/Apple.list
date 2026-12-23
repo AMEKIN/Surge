@@ -1,8 +1,17 @@
-# IP / ASN 兜底：在服务域名规则之后引用。
+# ==============================
+# Apple 裸 IP 兜底
+# ==============================
+# 类型: RULE-SET (IP/ASN)
+# 策略: Apple
+# 关联: Apple.list
+# 说明: 在服务域名规则之后引用，仅匹配裸 IP 连接，不触发 DNS 解析
+# 更新: 2026-12-23
+
+# --- IPv4 CIDR ---
+IP-CIDR,17.57.144.0/22,no-resolve
+IP-CIDR,17.188.20.0/23,no-resolve
+IP-CIDR,17.188.128.0/18,no-resolve
 IP-CIDR,17.249.0.0/16,no-resolve
 IP-CIDR,17.252.0.0/16,no-resolve
-IP-CIDR,17.57.144.0/22,no-resolve
-IP-CIDR,17.188.128.0/18,no-resolve
-IP-CIDR,17.188.20.0/23,no-resolve
 IP-CIDR,17.253.86.0/23,no-resolve
 IP-CIDR,17.253.150.10/32,no-resolve

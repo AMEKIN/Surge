@@ -1,21 +1,20 @@
 # ==============================
-# Amazon
+# Amazon 服务合集
 # ==============================
+# 类型: DOMAIN-SET
+# 策略: DIRECT
+# 说明: 覆盖 Amazon 零售、Kindle、Audible、AWS 官方控制台及旗下品牌；刻意排除第三方共享云与 CDN 根域名
+# 更新: 2026-12-23
 
-# ==============================
-# Amazon Retail / Account / Payments
-# ==============================
-.a2z.com
-.amzn.asia
+# --- 零售、账号与支付 ---
+.amazon.com
 .amzn.com
-.amzn.to
-.amznl.com
+.a2z.com
 .amazon.ae
 .amazon.ca
 .amazon.co.jp
 .amazon.co.uk
 .amazon.co.za
-.amazon.com
 .amazon.com.au
 .amazon.com.be
 .amazon.com.br
@@ -37,42 +36,36 @@
 .amazonpay.com
 .amazonpay.in
 .amazontrust.com
+.amzn.asia
+.amzn.to
+.amznl.com
 
-# ==============================
-# Amazon Retail Static / Affiliate
-# ==============================
-.amazonimages.com
+# --- 零售静态资源与联盟 ---
 .media-amazon.com
+.amazonimages.com
 .associates-amazon.com
 .images-amazon.com
 .ssl-images-amazon.com
 
-
-# ==============================
-# Amazon Business / Devices / Developer
-# ==============================
+# --- 企业、设备、游戏与开发者 ---
 .amazon.jobs
-.amazonappstore.com
 .amazonappservices.com
+.amazonappstore.com
 .amazonbusiness.com
 .amazonbusiness.org
 .amazonbusinessblog.com
 .amazondevicesupport.com
 .amazonfctours.com
-.amazonlaunchpad.com
 .amazongames.com
+.amazonlaunchpad.com
 .amazonluna.com
 .amazonvideodirect.com
 
-# ==============================
-# Alexa / Amazon Music
-# ==============================
-.amazonalexavoxcon.com
+# --- Alexa 与 Amazon Music ---
 .amazonmusic.com
+.amazonalexavoxcon.com
 
-# ==============================
-# Audible
-# ==============================
+# --- Audible ---
 .audible.com
 .audible.ca
 .audible.co.jp
@@ -85,12 +78,11 @@
 .audible.in
 .audible.it
 
-# ==============================
-# Kindle / Books
-# ==============================
+# --- Kindle 与图书 ---
+.kindle.com
+.createspace.com
 .kindle.co.jp
 .kindle.co.uk
-.kindle.com
 .kindle.de
 .kindle.es
 .kindle.fr
@@ -103,55 +95,48 @@
 .kindleoasis.org
 .kindleoasis.us
 .kindleoasisnews.com
-.createspace.com
 
-# ==============================
-# AWS Official Website / Console
+# --- AWS 官网与控制台 ---
 # 不包含客户自建 S3、Lambda、CloudFront 等共享业务域名
-# ==============================
 .aws.dev
+.signin.aws
+.awscloud.com
+.awsstatic.com
+.amazonworkdocs.com
 .awsapps.com
 .awsautopilot.com
 .awsbraket.com
-.awscloud.com
 .awscommandlineinterface.com
 .awsedstart.com
 .awseducate.com
 .awseducate.net
 .awseducate.org
 .awssecworkshops.com
-.awsstatic.com
 .awsthinkbox.com
 .awstrust.com
 .cdkworkshop.com
 .containersonaws.com
-.signin.aws
-.amazonworkdocs.com
 .thinkboxsoftware.com
 
-# ==============================
-# Amazon Entertainment / Brands
-# ==============================
-.boxofficemojo.com
+# --- 旗下品牌与娱乐 ---
 .imdb.com
+.wholefoodsmarket.com
+.boxofficemojo.com
 .imdb.to
 .media-imdb.com
+.wfm.com
 .wholecitiesfoundation.org
 .wholefoods.com
-.wholefoodsmarket.com
 .wholefoodsmarket.co.uk
 .wholekidsfoundation.org
 .wholeplanetfoundation.org
-.wfm.com
 .zappos.com
 
-# ==============================
-# 以下共享基础设施刻意不加入
-# 它们承载大量第三方 App / 游戏 / S3 Bucket / CDN 内容
-# ==============================
-# DOMAIN-SUFFIX,amazonaws.com
-# DOMAIN-SUFFIX,amazonaws.com.cn
-# DOMAIN-SUFFIX,amazonaws-china.com
-# DOMAIN-SUFFIX,cloudfront.net
-# DOMAIN-SUFFIX,amplifyapp.com
-# DOMAIN-SUFFIX,elasticbeanstalk.com
+# --- 刻意排除的共享基础设施 ---
+# 以下域名承载大量第三方 App / 游戏 / S3 Bucket / CDN 内容，刻意不加入：
+# .amazonaws.com
+# .amazonaws.com.cn
+# .amazonaws-china.com
+# .cloudfront.net
+# .amplifyapp.com
+# .elasticbeanstalk.com

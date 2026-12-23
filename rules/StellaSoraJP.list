@@ -1,7 +1,15 @@
-# ===== ステラソラ =====
+# ==============================
+# ステラソラ（星塔旅人 JP 手游专项）
+# ==============================
+# 类型: RULE-SET
+# 策略: Game
+# 说明: 自玩手游专项抓包规则：ステラソラ（Yostar 日服）
+# 更新: 2026-12-23
+
+# --- 游戏核心与 Yostar 平台 ---
+DOMAIN-SUFFIX,stellasora.jp
 DOMAIN-SUFFIX,yostar.co.jp
 DOMAIN-SUFFIX,yo-star.com
-DOMAIN-SUFFIX,stellasora.jp
 DOMAIN-SUFFIX,yostarplat.com
 DOMAIN,yostar-oversea-client-logging.ap-southeast-1.log.aliyuncs.com
 DOMAIN,yostar-oversea-netsdk-logging.ap-southeast-1.log.aliyuncs.com

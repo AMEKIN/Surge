@@ -1,31 +1,28 @@
 # ==============================
-# Speedtest by Ookla
+# Speedtest by Ookla（留档）
 # ==============================
+# 类型: RULE-SET
+# 策略: Abroad
+# 说明: 覆盖 Speedtest 主站、Ookla 测速节点平台、静态 CDN 及已收录合作测速节点
+# 更新: 2026-12-23
 
-# Speedtest 核心：API、配置、服务器目录、结果、官方测速节点
+# --- Speedtest / Ookla 核心与测速平台 ---
 DOMAIN-SUFFIX,speedtest.net
-
-# Ookla 主服务与测速节点平台
 DOMAIN-SUFFIX,ookla.com
 DOMAIN-SUFFIX,ooklaserver.net
-
-# Speedtest 静态资源 / CDN
 DOMAIN-SUFFIX,cdnst.net
-DOMAIN,www.speedtest.net.cdn.cloudflare.net
-
-# Ookla / Speedtest 关联服务
 DOMAIN-SUFFIX,pingtest.net
+DOMAIN-SUFFIX,speedtest.app
 DOMAIN-SUFFIX,speedtest.co
 DOMAIN-SUFFIX,speedtestcustom.com
 DOMAIN-SUFFIX,webtest.net
+DOMAIN,www.speedtest.net.cdn.cloudflare.net
 
-# Ookla 关联网络测绘与企业服务
+# --- Ookla 关联网络测绘与企业服务 ---
 DOMAIN-SUFFIX,cellmaps.com
-DOMAIN-SUFFIX,ekahau.com
 DOMAIN-SUFFIX,ekahau.cloud
+DOMAIN-SUFFIX,ekahau.com
 
-# 已收录的合作测速节点
+# --- 已收录合作测速节点 ---
 DOMAIN,ookla-speedtest-central.hgconair.hgc.com.hk
-
-# SoSIM / 3HK Speedtest 测速节点
 DOMAIN,sosimhk.datapath.three.com.hk

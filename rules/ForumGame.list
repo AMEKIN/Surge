@@ -1,6 +1,11 @@
 # ==============================
-# 巴哈姆特论坛 / 官方 App 社区与动画疯服务
+# 巴哈姆特社区与动画疯
 # ==============================
+# 类型: RULE-SET
+# 策略: 🇨🇳 台湾智能
+# 更新: 2026-12-23
+
+# --- 巴哈姆特主站与流媒体 CDN ---
 DOMAIN-SUFFIX,gamer.com.tw
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,bahamut.akamaized.net

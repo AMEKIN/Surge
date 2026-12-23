@@ -1,41 +1,37 @@
 # ==============================
 # YouTube
 # ==============================
+# 类型: DOMAIN-SET
+# 策略: Youtube
+# 说明: 位于 Google.list 之前，确保 YouTube 独立使用影音策略组；已清理原文件中的空章节
+# 更新: 2026-12-23
+
+# --- YouTube 核心 ---
 .youtube.com
 .youtu.be
 .yt.be
+.withyoutube.com
 .youtube-nocookie.com
 .youtubeeducation.com
-.withyoutube.com
-.youtubekids.com
 .youtubegaming.com
+.youtubekids.com
 
-# ==============================
-# YouTube Streaming / Images
-# ==============================
+# --- 流媒体与静态图片 ---
 .googlevideo.com
 .ytimg.com
 yt3.ggpht.com
-yt4.ggpht.com
 yt3.googleusercontent.com
+yt4.ggpht.com
 
-# ==============================
-# YouTube API / Player
-# ==============================
+# --- API 与播放器接口 ---
 youtubei.googleapis.com
-youtubeembeddedplayer.googleapis.com
-youtube.googleapis.com
-youtube-ui.l.google.com
-wide-youtube.l.google.com
 jnn-pa.googleapis.com
+wide-youtube.l.google.com
+youtube-ui.l.google.com
+youtube.googleapis.com
+youtubeembeddedplayer.googleapis.com
 
-# ==============================
-# YouTube Products
-# ==============================
-
-# ==============================
-# YouTube Regional Domains
-# ==============================
+# --- YouTube 区域域名（ccTLD） ---
 .youtube.ae
 .youtube.al
 .youtube.am
