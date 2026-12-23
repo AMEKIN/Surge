@@ -1,46 +1,47 @@
-# IP / ASN 条目已移至 ip/Cloudflare.list，由 Common.conf 在域名规则之后引用。
 # ==============================
-# Cloudflare
+# Cloudflare 基础设施与服务
 # ==============================
+# 类型: RULE-SET
+# 策略: Abroad
+# 关联: ip/Cloudflare.list
+# 更新: 2026-12-23
+
+# --- Cloudflare 核心 ---
 DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,cloudflare.net
 DOMAIN-SUFFIX,cloudflare.tv
 DOMAIN-SUFFIX,cloudflarestatus.com
 
-# Cloudflare DNS
+# --- Cloudflare DNS ---
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,one.one.one
 
-# Cloudflare WARP
-DOMAIN-SUFFIX,cloudflareclient.com
-DOMAIN-SUFFIX,warp.plus
-
-# Cloudflare Zero Trust
+# --- WARP 与 Zero Trust ---
 DOMAIN-SUFFIX,cloudflareaccess.com
-DOMAIN-SUFFIX,trycloudflare.com
+DOMAIN-SUFFIX,cloudflareclient.com
+DOMAIN-SUFFIX,cloudflarewarp.com
 DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,cfargotunnel.com
 DOMAIN-SUFFIX,cftunnel.com
-DOMAIN-SUFFIX,cloudflarewarp.com
+DOMAIN-SUFFIX,trycloudflare.com
+DOMAIN-SUFFIX,warp.plus
 
-# Cloudflare Developer
-DOMAIN-SUFFIX,cloudflare.dev
-DOMAIN-SUFFIX,cloudflare.app
-DOMAIN-SUFFIX,cloudflareapps.com
-DOMAIN-SUFFIX,cloudflareworkers.com
-DOMAIN-SUFFIX,pages.dev
+# --- 开发者平台与边缘存储 ---
 DOMAIN-SUFFIX,workers.dev
+DOMAIN-SUFFIX,pages.dev
 DOMAIN-SUFFIX,r2.dev
-DOMAIN-SUFFIX,imagedelivery.net
-DOMAIN-SUFFIX,videodelivery.net
-DOMAIN-SUFFIX,cloudflarestream.com
+DOMAIN-SUFFIX,cloudflare.app
+DOMAIN-SUFFIX,cloudflare.dev
+DOMAIN-SUFFIX,cloudflareapps.com
 DOMAIN-SUFFIX,cloudflarestorage.com
 DOMAIN-SUFFIX,cloudflarestoragegw.com
+DOMAIN-SUFFIX,cloudflarestream.com
+DOMAIN-SUFFIX,cloudflareworkers.com
+DOMAIN-SUFFIX,imagedelivery.net
+DOMAIN-SUFFIX,videodelivery.net
 
-# Cloudflare Protocol / Security
+# --- 协议、安全与分析 ---
 DOMAIN-SUFFIX,cloudflare-ech.com
 DOMAIN-SUFFIX,cloudflare-quic.com
 DOMAIN-SUFFIX,cloudflarechallenge.com
-
-# Cloudflare Analytics
 DOMAIN-SUFFIX,cloudflareinsights.com

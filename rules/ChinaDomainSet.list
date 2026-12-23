@@ -1,15 +1,13 @@
-.qpic.cn
-.gtimg.cn
-.weixin.qq.com.cn
-.imtt.qq.com
-.gepush.com
-cdn.angruo.com
-images-cn.ssl-images-amazon.com
-kc.kexinshe.com
-sms.imagetasks.com
-weixin.com
-www.libvideo.com
-www.yxssp.com
+# ==============================
+# 中国大陆直连域名合集（DOMAIN-SET 留档）
+# ==============================
+# 类型: DOMAIN-SET
+# 策略: DIRECT
+# 说明: 由 tools/convert_china_domainset.py 从 China.list 自动转换生成，请勿手动编辑
+# 更新: 2026-12-23
+
+# --- 中国大陆后缀与精确域名 ---
+.cn
 .00cdn.com
 .0123456789.com
 .0379home.com
@@ -934,7 +932,6 @@ www.yxssp.com
 .cmfchina.com
 .cmfu.com
 .cmpassport.com
-.cn
 .cn-east-2.myhuaweicloud.com
 .cn-east-3.myhuaweicloud.com
 .cn-north-1.myhuaweicloud.com
@@ -1405,6 +1402,7 @@ www.yxssp.com
 .geekpark.net
 .geetest.com
 .geilicdn.com
+.gepush.com
 .getui.com
 .gezida.com
 .gfan.com
@@ -3651,3 +3649,10 @@ www.yxssp.com
 .zybang.com
 .zyh365.com
 .zzdtec.com
+cdn.angruo.com
+images-cn.ssl-images-amazon.com
+kc.kexinshe.com
+sms.imagetasks.com
+weixin.com
+www.libvideo.com
+www.yxssp.com

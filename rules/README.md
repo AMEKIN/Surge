@@ -3,10 +3,11 @@
 所有规则文件均可通过 Raw 链接直接订阅：  
 `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/<文件名>`
 
-> **格式说明**
+> **格式与维护规范**
 > - **DOMAIN-SET**：仅包含纯域名/后缀（如 `.youtube.com`），需使用 `DOMAIN-SET,<URL>,<策略>` 引用。
 > - **RULE-SET**：标准 Surge 规则集（如 `DOMAIN-SUFFIX,...` / `IP-CIDR,...`），需使用 `RULE-SET,<URL>,<策略>` 引用。
 > - **`rules/ip/`**：从服务主规则中拆分出的裸 IP / ASN 兜底规则，建议放在域名规则之后并加 `no-resolve`，避免过早触发本地 DNS 解析。
+> - **统一排版与新增规范**：所有规则集统一遵循方案 A 排版与排序标准，新增或维护规则请先查阅 [`rules/AGENTS.md`](./AGENTS.md)。
 
 ---
 
@@ -33,13 +34,14 @@
 | 游戏平台与日区内容 | `Steam.list`、`Epic.list`、`Hoyoverse.list`、`Niconico.list`、`DMM.list` |
 | 运营商 | `CUniq.list` |
 
-### 3. `rules/ip/` 裸 IP / ASN 兜底规则（9 个，`RULE-SET`）
+### 3. `rules/ip/` 裸 IP / ASN 兜底规则（10 个，`RULE-SET`）
 
 建议配合 `no-resolve` 放在域名规则之后：
 
 - `rules/ip/Apple.list`
 - `rules/ip/Bilibili.list`
 - `rules/ip/Cloudflare.list`
+- `rules/ip/Hoyoverse.list`
 - `rules/ip/Meta.list`
 - `rules/ip/Netflix.list`
 - `rules/ip/Steam.list`

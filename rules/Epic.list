@@ -1,58 +1,37 @@
 # ==============================
-# Epic 平台核心
-# 覆盖账号、商店、库、授权、好友、启动器、下载接口、追踪、
-# Epic Online Services 的 ol / ak / on 子域等
+# Epic Games / Unreal Engine
 # ==============================
+# 类型: RULE-SET
+# 策略: Epic
+# 说明: 覆盖 Epic 平台、Unreal Engine、Fab、Quixel、Easy Anti-Cheat 及自营游戏官网；不包含第三方联机服务器
+# 更新: 2026-12-23
+
+# --- Epic 平台核心 ---
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
 
-# ==============================
-# Unreal Engine
-# 覆盖 Unreal Engine 官网、文档、Launcher 引擎下载 CDN、
-# Marketplace 历史资源、插件与引擎相关接口
-# ==============================
+# --- Unreal Engine / Fab / Quixel / Twinmotion ---
 DOMAIN-SUFFIX,unrealengine.com
+DOMAIN-SUFFIX,fab.com
+DOMAIN-SUFFIX,quixel.com
+DOMAIN-SUFFIX,realityscan.com
+DOMAIN-SUFFIX,sketchfab.com
+DOMAIN-SUFFIX,twinmotion.com
+DOMAIN,firc2czwza-dsn.algolia.net
 
-# ==============================
-# Epic Games Launcher 外部下载 / 登录验证
-# Epic 官方允许列表中的特殊第三方域名
-# ==============================
-DOMAIN,epicgames-download1.akamaized.net
-DOMAIN,epic-games-api.arkoselabs.com
+# --- 启动器下载 CDN 与验证 ---
 DOMAIN-SUFFIX,egdownload.fastly-edge.com
 DOMAIN-SUFFIX,epicgamescdn.com
 DOMAIN-SUFFIX,fortnite-vod.akamaized.net
-DOMAIN-SUFFIX,sketchfab.com
+DOMAIN,epic-games-api.arkoselabs.com
+DOMAIN,epicgames-download1.akamaized.net
 
-# ==============================
-# Fab / Unreal 资产库 / Marketplace 新入口
-# ==============================
-DOMAIN-SUFFIX,fab.com
+# --- Easy Anti-Cheat ---
+DOMAIN-SUFFIX,easy.ac
+DOMAIN-SUFFIX,eac-cdn.com
+DOMAIN-SUFFIX,easyanticheat.net
 
-# ==============================
-# Quixel Bridge / Megascans / Mixer
-# ==============================
-DOMAIN-SUFFIX,quixel.com
-
-# ==============================
-# Twinmotion / RealityScan
-# ==============================
-DOMAIN-SUFFIX,twinmotion.com
-DOMAIN-SUFFIX,realityscan.com
-
-# Twinmotion 云端库搜索服务
-DOMAIN,firc2czwza-dsn.algolia.net
-
-# ==============================
-# Epic 自营游戏网站
-# 不包含各游戏开发商自建联机服务器与第三方 CDN
-# ==============================
+# --- Epic 自营游戏网站 ---
+DOMAIN-SUFFIX,fallguys.com
 DOMAIN-SUFFIX,fortnite.com
 DOMAIN-SUFFIX,rocketleague.com
-DOMAIN-SUFFIX,fallguys.com
-
-# 2026-10-15：公开规则审计后的精选增量
-# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
-DOMAIN-SUFFIX,eac-cdn.com
-DOMAIN-SUFFIX,easy.ac
-DOMAIN-SUFFIX,easyanticheat.net

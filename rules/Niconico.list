@@ -1,22 +1,23 @@
 # ==============================
 # Niconico
 # ==============================
+# 类型: RULE-SET
+# 策略: Game
+# 更新: 2026-12-23
+
+# --- Niconico 核心 ---
 DOMAIN-SUFFIX,nicovideo.jp
 DOMAIN-SUFFIX,niconico.com
-DOMAIN-SUFFIX,nico.ms
 DOMAIN-SUFFIX,nico
+DOMAIN-SUFFIX,nico.ms
 
-# ==============================
-# Niconico Streaming / CDN
-# ==============================
+# --- 流媒体与 CDN ---
 DOMAIN-SUFFIX,nimg.jp
 DOMAIN-SUFFIX,simg.jp
 DOMAIN-SUFFIX,smilevideo.jp
 
-# ==============================
-# Niconico Creator / Community
-# ==============================
-DOMAIN-SUFFIX,nicodic.jp
-DOMAIN-SUFFIX,nicoseiga.jp
-DOMAIN-SUFFIX,nicomanga.jp
+# --- 创作者与社区服务 ---
 DOMAIN-SUFFIX,nicochannel.jp
+DOMAIN-SUFFIX,nicodic.jp
+DOMAIN-SUFFIX,nicomanga.jp
+DOMAIN-SUFFIX,nicoseiga.jp

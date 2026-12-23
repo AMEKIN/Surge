@@ -1,34 +1,30 @@
-# IP / ASN 条目已移至 ip/X.list，由 Common.conf 在域名规则之后引用。
 # ==============================
-# X
+# X / Twitter
 # ==============================
+# 类型: RULE-SET
+# 策略: Abroad
+# 关联: ip/X.list
+# 更新: 2026-12-23
+
+# --- X / Twitter 核心 ---
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,twitter.jp
+DOMAIN-SUFFIX,twttr.com
+DOMAIN-SUFFIX,twttr.net
 
-# ==============================
-# X Media
-# ==============================
+# --- 媒体与 CDN ---
 DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,twitter.map.fastly.net
+DOMAIN-SUFFIX,twtrdns.net
+DOMAIN-SUFFIX,twvid.com
 
-# ==============================
-# X Ads / Assets
-# ==============================
+# --- 广告与数字资产 ---
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 
-# ==============================
-# X Legacy Live / Status
-# ==============================
+# --- 历史直播与状态服务 ---
 DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv
 DOMAIN-SUFFIX,twitterstat.us
-
-# 2026-10-15：公开规则审计后的精选增量
-# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
-DOMAIN-SUFFIX,twtrdns.net
-DOMAIN-SUFFIX,twttr.com
-DOMAIN-SUFFIX,twttr.net
-DOMAIN-SUFFIX,twitter.map.fastly.net
-DOMAIN-SUFFIX,twitter.jp
-DOMAIN-SUFFIX,twvid.com

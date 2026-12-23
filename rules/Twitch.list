@@ -1,12 +1,17 @@
-# IP / ASN 条目已移至 ip/Twitch.list，由 Common.conf 在域名规则之后引用。
 # ==============================
 # Twitch
 # ==============================
+# 类型: RULE-SET
+# 策略: Abroad
+# 关联: ip/Twitch.list
+# 更新: 2026-12-23
+
+# --- Twitch 核心与流媒体 CDN ---
 DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,ttvnw.net
-DOMAIN-SUFFIX,jtvnw.net
-DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN-SUFFIX,ext-twitch.tv
+DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,live-video.net
 DOMAIN-SUFFIX,twitchcon.com
+DOMAIN-SUFFIX,twitchsvc.net

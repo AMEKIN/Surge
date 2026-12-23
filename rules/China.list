@@ -1,29 +1,15 @@
 # ==============================
-# Tencent Supplement
+# 中国大陆直连域名合集（留档）
 # ==============================
+# 类型: RULE-SET
+# 策略: DIRECT
+# 说明: 留档规则：主力配置当前使用 Loyalsoldier/surge-rules/release/direct.txt；本文件为本地离线留档
+#       已移除 4 条已被 DOMAIN-SUFFIX,cn 与 DOMAIN-SUFFIX,qq.com 覆盖的冗余子域（qpic.cn 等）
+#       配套可通过 tools/convert_china_domainset.py 生成 ChinaDomainSet.list 与 ChinaKeyword.list
+# 更新: 2026-12-23
 
-DOMAIN-SUFFIX,qpic.cn
-DOMAIN-SUFFIX,gtimg.cn
-DOMAIN-SUFFIX,weixin.qq.com.cn
-DOMAIN-SUFFIX,imtt.qq.com
-
-# ==============================
-# China Supplement
-# ==============================
-
-DOMAIN-SUFFIX,gepush.com
-DOMAIN,cdn.angruo.com
-DOMAIN,images-cn.ssl-images-amazon.com
-DOMAIN,kc.kexinshe.com
-DOMAIN,sms.imagetasks.com
-DOMAIN,weixin.com
-DOMAIN,www.libvideo.com
-DOMAIN,www.yxssp.com
-
-# ==============================
-# China Domains
-# ==============================
-
+# --- 中国大陆后缀与精确域名 ---
+DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,0123456789.com
 DOMAIN-SUFFIX,0379home.com
@@ -948,7 +934,6 @@ DOMAIN-SUFFIX,cmf.ltd
 DOMAIN-SUFFIX,cmfchina.com
 DOMAIN-SUFFIX,cmfu.com
 DOMAIN-SUFFIX,cmpassport.com
-DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,cn-east-2.myhuaweicloud.com
 DOMAIN-SUFFIX,cn-east-3.myhuaweicloud.com
 DOMAIN-SUFFIX,cn-north-1.myhuaweicloud.com
@@ -1419,6 +1404,7 @@ DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,geekpark.net
 DOMAIN-SUFFIX,geetest.com
 DOMAIN-SUFFIX,geilicdn.com
+DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,gezida.com
 DOMAIN-SUFFIX,gfan.com
@@ -3665,11 +3651,15 @@ DOMAIN-SUFFIX,zuoyebang.com
 DOMAIN-SUFFIX,zybang.com
 DOMAIN-SUFFIX,zyh365.com
 DOMAIN-SUFFIX,zzdtec.com
+DOMAIN,cdn.angruo.com
+DOMAIN,images-cn.ssl-images-amazon.com
+DOMAIN,kc.kexinshe.com
+DOMAIN,sms.imagetasks.com
+DOMAIN,weixin.com
+DOMAIN,www.libvideo.com
+DOMAIN,www.yxssp.com
 
-# ==============================
-# China Keyword
-# ==============================
-
+# --- 关键词兜底 ---
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,aliyun

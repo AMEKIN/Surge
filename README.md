@@ -18,7 +18,7 @@
 
 ## 一、规则合集（`rules/`）
 
-完整规则列表与格式说明（哪些需用 `DOMAIN-SET`、哪些需用 `RULE-SET`）请查看 [`rules/README.md`](./rules/README.md)。
+完整规则列表与格式说明（哪些需用 `DOMAIN-SET`、哪些需用 `RULE-SET`）请查看 [`rules/README.md`](./rules/README.md)；规则统一排版与维护规范见 [`rules/AGENTS.md`](./rules/AGENTS.md)。
 
 > **使用提示**：`Amazon.list`、`Google.list`、`Microsoft.list`、`Youtube.list`（以及保留的 `ChinaDomainSet.list`）为 **`DOMAIN-SET`** 格式；其余 `.list` 文件均为 **`RULE-SET`** 格式。部分服务的裸 IP / ASN 规则已拆至 `rules/ip/` 目录，建议放在域名规则之后并配合 `no-resolve` 使用。
 

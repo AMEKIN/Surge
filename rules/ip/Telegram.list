@@ -1,25 +1,39 @@
-# IP / ASN 条目已移至 ip/Telegram.list，由 Common.conf 在域名规则之后引用。
-# 官方 CIDR 来源：https://core.telegram.org/resources/cidr.txt
+# ==============================
+# Telegram 裸 IP 与 ASN 兜底
+# ==============================
+# 类型: RULE-SET (IP/ASN)
+# 策略: Telegram
+# 关联: Telegram.list
+# 说明: 在服务域名规则之后引用，仅匹配裸 IP 连接，不触发 DNS 解析；91.108.8.0/21 与 91.108.16.0/21 为官方相邻 /22 聚合
+# 更新: 2026-12-23
+
+# --- 官方 CIDR（IPv4） ---
+# 参考: https://core.telegram.org/resources/cidr.txt
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.8.0/21,no-resolve
 IP-CIDR,91.108.16.0/21,no-resolve
 IP-CIDR,91.108.56.0/22,no-resolve
-IP-CIDR,95.161.64.0/20,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
+
+# --- 历史网段与客户端探测 IP ---
+# 95.161.64.0/20: Telegram 历史 DC 段（AS62041；其内 95.161.76.100/31 已由 REJECT.list 优先拦截）
+# 194.221.250.50/32: 客户端动态传输探测节点（AS1273）
+IP-CIDR,95.161.64.0/20,no-resolve
 IP-CIDR,194.221.250.50/32,no-resolve
 
-# IPv6 CIDR
-IP-CIDR6,2001:b28:f23d::/48,no-resolve
-IP-CIDR6,2001:b28:f23f::/48,no-resolve
+# --- 官方 CIDR（IPv6） ---
+# 参考: https://core.telegram.org/resources/cidr.txt
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
 IP-CIDR6,2001:b28:f23c::/48,no-resolve
+IP-CIDR6,2001:b28:f23d::/48,no-resolve
+IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
 
-# Telegram 官方 ASN
-IP-ASN,62041,no-resolve
-IP-ASN,62014,no-resolve
-IP-ASN,59930,no-resolve
+# --- 官方 ASN ---
 IP-ASN,44907,no-resolve
+IP-ASN,59930,no-resolve
+IP-ASN,62014,no-resolve
+IP-ASN,62041,no-resolve
 IP-ASN,211157,no-resolve

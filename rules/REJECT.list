@@ -1,68 +1,42 @@
 # ==============================
-# 过时、无用登陆域名，不影响使用
+# 广告、追踪与无效请求预拦截
 # ==============================
-DOMAIN,sdk.open.talk.gepush.com
-IP-CIDR,119.28.28.88/32,no-resolve
+# 类型: RULE-SET
+# 策略: REJECT
+# 说明: 位于 Common.conf 规则最顶部（pre-matching）；包含少量实测无公网解析或拼写错误域名以加速失败返回
+# 更新: 2026-12-23
 
-# ==============================
-# 美团：代理环境下可能请求的无公网解析诊断域名
-# ==============================
-DOMAIN,maplocatesdksnapshot.d.meituan.net
-
-# ==============================
-# KFC 无效广告/追踪请求
-# ==============================
-DOMAIN,adttrackingprd.hwwt8.com
-
-# ==============================
-# JPush IPv6 探测；当前 IPv6 已关闭
-# ==============================
-DOMAIN,status-ipv6.jpush.cn
-
-# ==============================
-# MyCUniq App 生成的无效域名
-# ==============================
-DOMAIN,zfb.cuniq.comundefined
-
-# ==============================
-# Pixiv 实际命中：广告 SDK / 归因 / 行为统计
-# ==============================
+# --- Pixiv 实测广告 SDK / 归因 / 上报 ---
 DOMAIN,analytics-ios-tcp.rayjump.com
+DOMAIN,check.rayjump.com
 DOMAIN,configure.rayjump.com
-DOMAIN,policy.rayjump.com
-DOMAIN,odf.app-ads-services.com
+DOMAIN,d1tru86qrby720.cloudfront.net
 DOMAIN,impression-east.liftoff.io
 DOMAIN,lazy.rayjump.com
-DOMAIN,check.rayjump.com
-DOMAIN,d1tru86qrby720.cloudfront.net
-
-# Pixiv Mintegral 广告 SDK 观测上报
 DOMAIN,observe-tcp.mintegral.net
+DOMAIN,odf.app-ads-services.com
+DOMAIN,policy.rayjump.com
 
-# ==============================
-# Niconico实际命中： InMobi 移动广告
-# ==============================
-DOMAIN,ads.inmobi.com
-
-# ==============================
-# Speedtest 实际命中：广告与统计请求
-# ==============================
-DOMAIN,media.admob.com
+# --- Speedtest 实测广告与统计 ---
 DOMAIN,mads.amazon-adsystem.com
+DOMAIN,media.admob.com
 DOMAIN,ssl.google-analytics.com
 
-# ==============================
-# QQ 实际命中：疑似失效的裸 IP 后台请求
-# ==============================
-IP-CIDR,120.233.51.141/32,no-resolve
+# --- Niconico 实测移动广告（InMobi） ---
+DOMAIN,ads.inmobi.com
 
-# ==============================
-# 减少Telegram 转圈
-# ==============================
-IP-CIDR,95.161.76.100/31,no-resolve
-
-# ==============================
-# 友盟+移动统计 / 日志上报
-# ==============================
+# --- 国内 App 广告追踪、统计与无效诊断请求 ---
+# 含美团无公网解析诊断域、KFC 追踪、JPush IPv6 探测、MyCUniq 拼写错误域、友盟上报与旧推送域
+DOMAIN,adttrackingprd.hwwt8.com
 DOMAIN,cnlogs.umeng.com
+DOMAIN,maplocatesdksnapshot.d.meituan.net
+DOMAIN,sdk.open.talk.gepush.com
+DOMAIN,status-ipv6.jpush.cn
+DOMAIN,zfb.cuniq.comundefined
 
+# --- 裸 IP 拦截（Telegram 防转圈与失效后台探测） ---
+# 95.161.76.100/31: 减少 Telegram 连接转圈（优先于 ip/Telegram.list）
+# 119.28.28.88/32: 过时登录/推送裸 IP；120.233.51.141/32: QQ 实测疑似失效后台裸 IP
+IP-CIDR,95.161.76.100/31,no-resolve
+IP-CIDR,119.28.28.88/32,no-resolve
+IP-CIDR,120.233.51.141/32,no-resolve

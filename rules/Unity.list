@@ -1,35 +1,21 @@
 # ==============================
-# Unity 全球核心服务
-# Hub、Editor、账号、授权、许可证、Package Manager、
-# Asset Store、UGS、Cloud Build、Analytics、Dashboard、
-# Ads Dashboard、文档、Learn、Issue Tracker 等
+# Unity 开发者生态服务（留档）
 # ==============================
+# 类型: RULE-SET
+# 策略: Abroad
+# 说明: 覆盖 Unity Hub/Editor、Cloud Content Delivery、DevOps/Plastic SCM、Vivox、Parsec 及中国区服务
+# 更新: 2026-12-23
+
+# --- Unity 全球核心与内容分发 ---
 DOMAIN-SUFFIX,unity.com
 DOMAIN-SUFFIX,unity3d.com
-
-# ==============================
-# Unity Cloud Content Delivery / Addressables
-# ==============================
 DOMAIN-SUFFIX,unity3dusercontent.com
 
-# ==============================
-# Unity DevOps / Unity Version Control / Plastic SCM
-# ==============================
+# --- DevOps / Vivox / Parsec ---
+DOMAIN-SUFFIX,parsec.app
 DOMAIN-SUFFIX,plasticscm.com
-
-# ==============================
-# Unity Vivox 语音与文字聊天
-# ==============================
 DOMAIN-SUFFIX,vivox.com
 
-# ==============================
-# Unity Parsec
-# 远程协作、远程桌面、主机连接与 Web 控制台
-# ==============================
-DOMAIN-SUFFIX,parsec.app
-
-# ==============================
-# Unity China / 团结引擎 / 中国 Package CDN
-# ==============================
+# --- Unity China / 团结引擎 ---
 DOMAIN-SUFFIX,unity.cn
 DOMAIN-SUFFIX,unitychina.cn

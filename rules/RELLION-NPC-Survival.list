@@ -1,33 +1,30 @@
 # ==============================
-# レリオン：NPCたちの生存記 （瑞利昂(RELLION)：NPC的生存記）
+# レリオン：NPCたちの生存記（手游专项）
 # ==============================
-DOMAIN-SUFFIX,release.rellion.daerisoft.com
+# 类型: RULE-SET
+# 策略: Game
+# 说明: 自玩手游专项抓包规则：レリオン：NPCたちの生存記（瑞利昂：NPC的生存記）
+#       已清理 4 条被同文件父级后缀覆盖的冗余项（release.rellion.daerisoft.com、rt/ms.applovin.com、googleads.g.doubleclick.net）
+# 更新: 2026-12-23
+
+# --- 游戏核心与资源分发 ---
+# 注：disneyplus.com 与 disney.api.edge.bamgrid.com 为原抓包留档条目，按需可移除
+DOMAIN-SUFFIX,rellion.daerisoft.com
 DOMAIN-SUFFIX,largosoft.co.kr
-DOMAIN-SUFFIX,skan.singular.net
 DOMAIN-SUFFIX,disney.api.edge.bamgrid.com
 DOMAIN-SUFFIX,disneyplus.com
 DOMAIN-SUFFIX,ip-api.com
-DOMAIN-SUFFIX,rellion.daerisoft.com
+DOMAIN-SUFFIX,skan.singular.net
+DOMAIN,cdp.cloud.unity3d.com
 DOMAIN,config.uca.cloud.unity3d.com
 DOMAIN,d1nwgis9k7jfpx.cloudfront.net
-DOMAIN,cdp.cloud.unity3d.com
 
-# ==============================
-# 游戏激励广告 / 广告加载实际命中
-# ==============================
-# Google Ads
-DOMAIN,lh3.googleadsserving.cn
-DOMAIN,googleads.g.doubleclick.net
-DOMAIN,tpc.googlesyndication.com
-DOMAIN,pagead2.googlesyndication.com
-DOMAIN,www.googletagservices.com
-DOMAIN,pagead2.googleadservices.com
-
-# AppLovin / MAX
-DOMAIN,rt.applovin.com
-DOMAIN,ms.applovin.com
+# --- 游戏激励广告与统计回调 ---
 DOMAIN-SUFFIX,applovin.com
-
-# Firebase / 广告分析与回调
-DOMAIN,app-analytics-services.com
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN,app-analytics-services.com
+DOMAIN,lh3.googleadsserving.cn
+DOMAIN,pagead2.googleadservices.com
+DOMAIN,pagead2.googlesyndication.com
+DOMAIN,tpc.googlesyndication.com
+DOMAIN,www.googletagservices.com

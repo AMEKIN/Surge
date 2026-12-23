@@ -1,20 +1,19 @@
 # ==============================
-# qBittorrent Core Related Domains
+# qBittorrent 核心与常用 Tracker（留档）
 # ==============================
+# 类型: RULE-SET
+# 策略: DIRECT
+# 说明: 留档规则：macOS 主力配置已改用 PROCESS-NAME 直接放行 qBittorrent.app
+#       已移除被 torrent.eu.org 覆盖的冗余子域 tracker.torrent.eu.org；github.com 仅用于独立启用检查更新
+# 更新: 2026-12-23
 
-# Official / update
+# --- 官网与版本更新 ---
 DOMAIN-SUFFIX,qbittorrent.org
 DOMAIN-SUFFIX,github.com
 
-# Common public tracker domains
-DOMAIN-SUFFIX,opentrackr.org
-DOMAIN-SUFFIX,openbittorrent.com
-DOMAIN-SUFFIX,torrent.eu.org
-DOMAIN-SUFFIX,tracker.torrent.eu.org
-
-# Optional legacy / fallback trackers
+# --- 常用公共 Tracker ---
 DOMAIN-SUFFIX,bitsearch.to
 DOMAIN-SUFFIX,leechers-paradise.org
-
-# RSS / torrent index sites (optional, depends on user usage)
-# DOMAIN-SUFFIX (add your sources manually here)
+DOMAIN-SUFFIX,openbittorrent.com
+DOMAIN-SUFFIX,opentrackr.org
+DOMAIN-SUFFIX,torrent.eu.org

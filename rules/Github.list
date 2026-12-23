@@ -1,58 +1,48 @@
 # ==============================
-# GitHub
+# GitHub 与 npm 开发服务
 # ==============================
+# 类型: RULE-SET
+# 策略: Abroad
+# 更新: 2026-12-23
+
+# --- GitHub 核心与安全验证 ---
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,githubassets.com
-DOMAIN-SUFFIX,githubapp.com
+DOMAIN-SUFFIX,dependabot.com
+DOMAIN-SUFFIX,gh.io
+DOMAIN-SUFFIX,ghe.com
+DOMAIN-SUFFIX,github.ai
+DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github.io
-DOMAIN-SUFFIX,githubstatus.com
-DOMAIN-SUFFIX,github.blog
-DOMAIN-SUFFIX,ghe.com
-DOMAIN-SUFFIX,gh.io
-DOMAIN-SUFFIX,github.ai
+DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,githubsupport.com
-
-# ==============================
-# GitHub Content / Release
-# ==============================
-DOMAIN,github-cloud.s3.amazonaws.com
-
-# ==============================
-# GitHub Packages
-# ==============================
-DOMAIN-SUFFIX,ghcr.io
-
-# ==============================
-# GitHub Copilot
-# ==============================
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN,default.exp-tas.com
-
-# ==============================
-# GitHub Services
-# ==============================
-DOMAIN,repo.new
-DOMAIN-SUFFIX,opensource.guide
-DOMAIN-SUFFIX,githubnext.com
-DOMAIN-SUFFIX,githubuniverse.com
-
-# ==============================
-# npm
-# ==============================
-DOMAIN-SUFFIX,npmjs.com
-DOMAIN-SUFFIX,npmjs.org
-
-# 2026-10-15：公开规则审计后的精选增量
-# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
-DOMAIN-SUFFIX,dependabot.com
 DOMAIN-SUFFIX,octocaptcha.com
 DOMAIN,github-api.arkoselabs.com
+
+# --- 内容存储、Release 与 Actions 产物 ---
+DOMAIN,github-cloud.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
 DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
 DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
 DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net
+
+# --- GitHub Packages 与 Copilot ---
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,default.exp-tas.com
+
+# --- GitHub 生态与社区 ---
+DOMAIN-SUFFIX,githubnext.com
+DOMAIN-SUFFIX,githubuniverse.com
+DOMAIN-SUFFIX,opensource.guide
+DOMAIN,repo.new
+
+# --- npm ---
+DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,npmjs.com

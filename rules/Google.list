@@ -1,13 +1,23 @@
 # ==============================
-# Google
+# Google 服务合集
 # ==============================
-dns.google
-www.googletagmanager.com
+# 类型: DOMAIN-SET
+# 策略: Google
+# 说明: 覆盖 Google 核心、Workspace、Chrome/Android、开发者及 Firebase；AI 与 YouTube 子域已由上方规则优先分流
+#       有意保留 .google.cn / .googleapis.cn / .gstatic.cn 等 CN 镜像域维持走 Google 策略
+# 更新: 2026-12-23
+
+# --- Google 核心 ---
 .google.com
+.google.dev
 .google.net
 .google.org
-.google.dev
 .google.ventures
+.withgoogle.com
+dns.google
+www.googletagmanager.com
+
+# --- Google 区域域名（ccTLD） ---
 .google.ad
 .google.ae
 .google.al
@@ -199,131 +209,112 @@ www.googletagmanager.com
 .google.vu
 .google.ws
 
-# ==============================
-# Google Account / Workspace
-# ==============================
+# --- Google 账号与 Workspace ---
 .gmail.com
-.googlemail.com
-.gsuite.com
-.googleapps.com
-.googleapps-cn.com
-.googleusercontent.com
-.usercontent.goog
 .googleapis.com
-.googleapis.cn
-.googleapis-cn.com
+.googleusercontent.com
 .google-drive.com
+.googleapis-cn.com
+.googleapis.cn
+.googleapps-cn.com
+.googleapps.com
 .googledrive.com
+.googlemail.com
 .googlephotos.com
 .googleplay.com
+.gsuite.com
+.usercontent.goog
 
-# ==============================
-# Google Network
-# ==============================
-.1e100.net
-.ggpht.com
+# --- Google 网络与基础设施 ---
 .gstatic.com
-.gstatic.cn
+.ggpht.com
+.1e100.net
+.turns.goog
+.googlezip.net
 .gstatic-cn.com
+.gstatic.cn
 .gstaticcnapps.cn
 .gvt0.com
-.gvt1.com
 .gvt1-cn.com
-.gvt2.com
+.gvt1.com
 .gvt2-cn.com
+.gvt2.com
 .gvt3.com
 .gvt5.com
 .gvt6.com
 .gvt7.com
 .gvt9.com
-.googlezip.net
 .pki.goog
 
-# ==============================
-# Google Search / Maps
-# ==============================
+# --- 搜索、地图与短链 ---
 .g.co
 .goo.gl
-.g.page
+.googlemaps.com
 .c.gle
 .chat.gle
-.meet.new
-.googlemaps.com
+.g.page
 .googlearth.com
-.waze.com
-.tenor.com
-.plus.codes
 .itasoftware.com
+.meet.new
+.plus.codes
+.tenor.com
+.waze.com
 
-# ==============================
-# Google Chrome / Android
-# ==============================
+# --- Chrome 与 Android ---
 .android.com
-.androidtv.com
 .chrome.com
-.chromeos.dev
 .chromium.org
-.chromestatus.com
+.androidtv.com
 .chromeexperiments.com
+.chromeos.dev
+.chromestatus.com
 .crbug.com
-.widevine.com
-.webrtc.org
 .web.dev
 .webmproject.org
+.webrtc.org
+.widevine.com
 
-# ==============================
-# Google Developer
-# ==============================
+# --- Google 开发者生态 ---
 .abc.xyz
-.g.dev
-.go.dev
-.golang.org
-.golang.net
-.dart.dev
-.flutter.dev
 .angular.dev
 .angular.io
 .bazel.build
-.tensorflow.org
-.tfhub.dev
-.kaggle.com
-.kaggle.io
+.crrev.com
+.dart.dev
+.deps.dev
+.flutter.dev
+.g.dev
+.gerritcodereview.com
+.go.dev
+.golang.net
+.golang.org
 .googlecode.com
 .googlesource.com
-.gerritcodereview.com
-.crrev.com
-.deps.dev
+.kaggle.com
+.kaggle.io
 .material.io
 .opensourceinsights.dev
 .openthread.io
 .openweave.io
+.tensorflow.org
+.tfhub.dev
 .webpkgcache.com
 
-# ==============================
-# Google Security
-# ==============================
+# --- 安全与人机验证 ---
 .recaptcha.net
-.recaptcha-cn.net
-.keytransparency.org
 .keytransparency.foo
+.keytransparency.org
+.recaptcha-cn.net
 
-# ==============================
-# Google Voice / Related Services
-# ==============================
-voice.telephony.goog
+# --- Google Voice 与关联业务 ---
 .googlevoice.com
 .nest.com
-.waymo.com
 .verily.com
+.waymo.com
 .x.company
+voice.telephony.goog
 
-# ==============================
-# Firebase Crashlytics
-# ==============================
+# --- Firebase ---
 .crashlytics.com
-
-# ==============================
-# Firebase Realtime Database
-# ==============================
-.firebaseio.com
 .firebasedatabase.app
+.firebaseio.com

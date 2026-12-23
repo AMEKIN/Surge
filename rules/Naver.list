@@ -1,21 +1,17 @@
 # ==============================
-# NAVER 韩国主站、账号、搜索、Cafe、Blog、地图、购物、
-# Game Lounge、Webtoon Korea、开发者 API 与静态资源
+# NAVER / WEBTOON
 # ==============================
+# 类型: RULE-SET
+# 策略: NAVER
+# 说明: 覆盖 NAVER 韩国主站、Cafe、Blog、Game Lounge、Webtoon 与静态资源 CDN
+# 更新: 2026-12-23
 
-# NAVER 核心服务
+# --- NAVER 核心与静态资源 ---
 DOMAIN-SUFFIX,naver.com
-
-# NAVER 静态脚本、页面资源、分享组件等
 DOMAIN-SUFFIX,naver.net
-
-# NAVER 图片、封面、头像、帖子图片、Game Lounge 静态资源 CDN
 DOMAIN-SUFFIX,pstatic.net
-
-# 全球版 WEBTOON 是独立服务体系。
-DOMAIN-SUFFIX,webtoons.com
-
-# 2026-10-15：公开规则审计后的精选增量
-# 来源：https://github.com/v2fly/domain-list-community/tree/c6adacf29cc4fb05e04651fcf03e00989ef9f797/data
 DOMAIN-SUFFIX,naver.me
 DOMAIN-SUFFIX,navercorp.com
+
+# --- WEBTOON 全球版 ---
+DOMAIN-SUFFIX,webtoons.com

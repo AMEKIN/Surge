@@ -1,37 +1,39 @@
-# IP / ASN 条目已移至 ip/Steam.list，由 Common.conf 在域名规则之后引用。
 # ==============================
-# Steam
+# Steam / Valve
 # ==============================
+# 类型: RULE-SET
+# 策略: Steam
+# 关联: ip/Steam.list
+# 说明: 已清理 6 个已停服/NXDOMAIN 旧合作 CDN（hwcdn.net、qtlglb.com），并补充 Akamai EdgeSuite 域
+# 更新: 2026-12-23
+
+# --- Steam 核心与社区 ---
 DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,steamcommunity.com
-DOMAIN-SUFFIX,steamgames.com
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-SUFFIX,s.team
+DOMAIN-SUFFIX,steam-chat.com
+DOMAIN-SUFFIX,steam.tv
+DOMAIN-SUFFIX,steamconnecttest.com
+DOMAIN-SUFFIX,steamgames.com
 DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamusercontent.com
-DOMAIN-SUFFIX,steam-chat.com
-DOMAIN-SUFFIX,steamconnecttest.com
-DOMAIN-SUFFIX,s.team
-DOMAIN-SUFFIX,steam.tv
 
-# ==============================
-# Steam Client / Steamworks
-# ==============================
+# --- 客户端、Steamworks 与 Valve ---
+DOMAIN-SUFFIX,valvesoftware.com
+DOMAIN-SUFFIX,valve.net
+DOMAIN-SUFFIX,dota2.com
 DOMAIN-SUFFIX,steam-api.com
 DOMAIN-SUFFIX,steamdeck.com
 DOMAIN-SUFFIX,steamos.cloud
-DOMAIN-SUFFIX,dota2.com
-DOMAIN-SUFFIX,valve.net
-DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN,steamcloudsweden.blob.core.windows.net
 DOMAIN,steamugcquincy.blob.core.windows.net
 
-# ==============================
-# Steam CDN
-# ==============================
+# --- Steam 官方 CDN ---
+DOMAIN-SUFFIX,steambroadcast.akamaized.net
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
-DOMAIN-SUFFIX,steambroadcast.akamaized.net
 DOMAIN-SUFFIX,steammobile.akamaized.net
 DOMAIN-SUFFIX,steampipe-kr.akamaized.net
 DOMAIN-SUFFIX,steampipe-partner.akamaized.net
@@ -40,18 +42,11 @@ DOMAIN-SUFFIX,steamstore-a.akamaihd.net
 DOMAIN-SUFFIX,steamusercontent-a.akamaihd.net
 DOMAIN-SUFFIX,steamuserimages-a.akamaihd.net
 DOMAIN-SUFFIX,steamvideo-a.akamaihd.net
+DOMAIN,steamcommunity-a.akamaihd.net.edgesuite.net
 
-# ==============================
-# Steam CDN Partners
-# ==============================
-DOMAIN,edge.steam-dns.top.comcast.net
+# --- 合作方边缘 CDN ---
 DOMAIN,edge.steam-dns-2.top.comcast.net
-DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
-DOMAIN,f3b7q2p3.ssl.hwcdn.net
-DOMAIN,steam.apac.qtlglb.com
-DOMAIN,steam.eca.qtlglb.com
-DOMAIN,steam.naeu.qtlglb.com
-DOMAIN,steam.ru.qtlglb.com
+DOMAIN,edge.steam-dns.top.comcast.net
 DOMAIN,steam.cdn.on.net
 DOMAIN,steam.cdn.orcon.net.nz
 DOMAIN,steam.cdn.slingshot.co.nz
