@@ -1,72 +1,144 @@
-# Surge 自用规则、图标与模块合集
+# Surge Ruleset, Profiles & Utilities
 
-自用的 Surge 分流规则、512×512 官方 App 图标库、面板模块及配套脚本合集。  
-规则来源于实际抓包请求与整理整合，主要面向日常主力分流与小众自玩手游分流；面板模块用于日常 DNS、出口质量、节点测速、流媒体解锁与异常请求排查。
+面向 **Surge（iOS / macOS / tvOS）** 的分流规则集、开箱默认配置模板、策略组 App 图标库与 iOS 面板诊断模块合集。
 
-## 目录结构
+所有规则基于日常抓包持续维护，按 `DOMAIN-SET`、`RULE-SET` 与 `rules/ip/` 清晰分层；可整套导入快速落地，也可按需单独引入任意规则、图标或诊断模块。
+
+> [!TIP]
+> 如需在 Windows / Linux 或 **Clash Party（Mihomo 内核）** 上使用同源分流方案，配套衍生仓库见 **[AMEKIN/Mihomo](https://github.com/AMEKIN/Mihomo)**（每日由 GitHub Actions 自动转换为 Mihomo 原生格式并同步）。
+
+---
+
+## 按需选用
+
+| 使用场景 | 入口 | 内容概览 |
+| :--- | :--- | :--- |
+| **整套配置开箱使用** | [`profiles/`](./profiles/README.md) | iOS / macOS 独立默认配置模板，填入节点订阅即可运行 |
+| **按需引入分流规则** | [`rules/`](./rules/README.md) | 规范化分流规则（覆盖主力服务、小众手游与历史留档） |
+| **策略组 App 图标库** | [`icons/icons.json`](./icons/icons.json) | 统一 `512×512` PNG 策略组 App 图标，支持一键订阅 |
+| **网络与解锁排查面板** | [`modules/`](./modules/README.md) | Surge iOS 面板诊断与监控 `.sgmodule` 模块 |
+
+---
+
+## 一、快速上手：默认配置模板（`profiles/`）
+
+适合希望快速搭建整套日常分流的用户，内置常用策略组、图标与 GitHub Raw 自动更新规则。导入后仅需在 `[Proxy Group]` 的 `订阅源` 中替换为自己的节点订阅地址即可使用，详见 [`profiles/README.md`](./profiles/README.md)。
+
+| 平台 | 配置文件 | 直接导入 Raw 链接 |
+| :--- | :--- | :--- |
+| **Surge iOS / iPadOS** | [`Surge-iOS.conf`](./profiles/Surge-iOS.conf) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/profiles/Surge-iOS.conf` |
+| **Surge macOS** | [`Surge-macOS.conf`](./profiles/Surge-macOS.conf) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/profiles/Surge-macOS.conf` |
+
+---
+
+## 二、分流规则集（`rules/`）
+
+规则采用统一排版与排序规范（见 [`rules/AGENTS.md`](./rules/AGENTS.md)），按性能与匹配特征拆分为三层，完整目录与一键引用示例见 **[`rules/README.md`](./rules/README.md)**：
+
+- **`DOMAIN-SET`**：`Amazon`、`Google`、`Microsoft`、`Youtube`（及留档 `ChinaDomainSet`），纯域名/后缀结构，匹配开销更低。
+- **`RULE-SET`**：涵盖 AI、流媒体、社交社区、游戏平台、金融运营商、小众日服手游专项及历史留档规则。
+- **`rules/ip/`**：从主力服务中拆分的裸 IP / ASN 兜底规则，统一后置于域名规则之后并附带 `no-resolve`，避免提前触发本地 DNS 解析。
+
+```ini
+# 最小引用示例（可直接粘贴至 [Rule] 对应段位）
+DOMAIN-SET,https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/Google.list,Google,extended-matching
+RULE-SET,https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/AI.list,AI,extended-matching,no-resolve
+RULE-SET,https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/ip/Telegram.list,Telegram,no-resolve
+```
+
+### 小众与日服手游专项规则（`RULE-SET`）
+
+面向常规上游规则库较少覆盖的日服与小众手游，按实际抓包整理留档：
+
+| 游戏名称 | 规则文件 | Raw 订阅链接 |
+| :--- | :--- | :--- |
+| ネコぱら セカイコネクト | [`NekoparaSekaiConnect.list`](./rules/NekoparaSekaiConnect.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/NekoparaSekaiConnect.list` |
+| ステラソラ | [`StellaSoraJP.list`](./rules/StellaSoraJP.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/StellaSoraJP.list` |
+| ドラゴンクエストスマッシュグロウ | [`DoragonKuesuto.list`](./rules/DoragonKuesuto.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/DoragonKuesuto.list` |
+| レリオン：NPCたちの生存記 | [`RELLION-NPC-Survival.list`](./rules/RELLION-NPC-Survival.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/RELLION-NPC-Survival.list` |
+| Dragon Village 3 | [`DragonVillage3.list`](./rules/DragonVillage3.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/DragonVillage3.list` |
+| メメントモリ（MementoMori） | [`MementoMori.list`](./rules/MementoMori.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/MementoMori.list` |
+| ドットアビス | [`Dottoabisu.list`](./rules/Dottoabisu.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/Dottoabisu.list` |
+| 無職転生【クロエコ】 | [`Kuroeko.list`](./rules/Kuroeko.list) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/Kuroeko.list` |
+
+---
+
+## 三、策略组 App 图标库（`icons/`）
+
+收录常见服务与 App 对应的策略组图标，全部统一为 `512×512` PNG，适用于 Surge 策略组图标美化（可直接订阅合集，也可按文件名引用单张 PNG）。
+
+- **Surge 图标合集订阅链接**（Surge → 设置 / 策略组图标 → 添加图标合集 URL）：
+  ```text
+  https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/icons/icons.json
+  ```
+
+<details>
+<summary>查看已收录的图标分类概览</summary>
+
+- **AI 服务**：`ChatGPT`、`Claude`、`GoogleGemini`、`Grok`、`MetaAI`
+- **流媒体与影音**：`Netflix`、`Disney`、`YouTube`、`Hulu`、`Paramount`、`TikTok`、`AppleTV`、`bilibili`、`bilibiliB`、`bilibiliW`、`Shazam`
+- **社交与社区**：`TelegramMessenger`、`Discord`、`X`、`Facebook`、`Instagram`、`MetaMessenger`、`MetaHorizon`、`Reddit`、`NAVER`
+- **系统、开发与代理工具**：`AppleCare`、`AppleClassicMac`、`Google`、`GoogleChrome`、`Windows`、`Surge5`、`Shadowrocket`、`Tailscale`、`Termius`、`FlowerCloud`、`UnityRemote5`
+- **游戏与日区内容**：`SteamMobile`、`EpicGames`、`DMM`
+- **金融、运营商与生活**：`Bybit`、`OKX`、`Krak`、`PayPal`、`eBay`、`giffgaff`、`7Eleven`、`BURGERKING`、`DominosPizzaUSA`、`KFC`、`McDonald`
+
+完整图标文件列表见 [`icons/`](./icons/) 与 [`icons/icons.json`](./icons/icons.json)。
+
+</details>
+
+---
+
+## 四、面板诊断与监控模块（`modules/`）
+
+用于日常 DNS 诊断、出口质量检查、节点测速、流媒体解锁测试与异常请求排查（均面向 Surge iOS 面板）。安装方式与可配参数说明见 **[`modules/README.md`](./modules/README.md)**。
+
+| 模块 | 核心用途 | 参数要求 | 模块文件 |
+| :--- | :--- | :--- | :--- |
+| **DNS 诊断与缓存维护** | 测试 AliDNS / DNSPod DoH 延迟，点击一键清缓存 | 开箱即用 | [`DNS-Status-Cache-Maintenance.sgmodule`](./modules/DNS-Status-Cache-Maintenance.sgmodule) |
+| **网络出口质量检测** | 展示直连 IP、代理出口 IP、地区与延迟 | 开箱即用 | [`proxy-ip.sgmodule`](./modules/proxy-ip.sgmodule) |
+| **Proxy 节点测速** | 对指定策略组出口进行 10 秒 Cloudflare 延迟与上下行测速 | 可选 `PROXY_GROUP` | [`Proxy-SpeedTest.sgmodule`](./modules/Proxy-SpeedTest.sgmodule) |
+| **流媒体解锁检测** | 检测当前出口对 Netflix / Disney+ / YouTube / Prime Video 解锁状态 | 支持自定义策略组 | [`Stream-Group-Unlock.sgmodule`](./modules/Stream-Group-Unlock.sgmodule) |
+| **FINAL 命中监控** | 扫描最近命中 `FINAL` 的请求，辅助发现遗漏规则 | 开箱即用 | [`FINAL-Leak-Monitor.sgmodule`](./modules/FINAL-Leak-Monitor.sgmodule) |
+| **请求失败监控** | 扫描最近请求中的超时、DNS 失败与 HTTP 5xx | 开箱即用 | [`Request-Failure-Monitor.sgmodule`](./modules/Request-Failure-Monitor.sgmodule) |
+| **DeepSeek 余额监控** | 面板展示余额并支持低余额定时通知 | **需填 `API_KEY`** | [`DeepSeek-Balance.sgmodule`](./modules/DeepSeek-Balance.sgmodule) |
+
+<details>
+<summary>展开复制全部模块的 Raw 安装链接</summary>
+
+```text
+# DNS 诊断与缓存维护
+https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/DNS-Status-Cache-Maintenance.sgmodule
+
+# 网络出口质量检测
+https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/proxy-ip.sgmodule
+
+# Proxy 节点测速
+https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/Proxy-SpeedTest.sgmodule
+
+# 流媒体解锁检测
+https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/Stream-Group-Unlock.sgmodule
+
+# FINAL 命中监控
+https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/FINAL-Leak-Monitor.sgmodule
+
+# 请求失败监控
+https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/Request-Failure-Monitor.sgmodule
+
+# DeepSeek 余额监控（安装后需在模块参数中填入 API_KEY）
+https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/DeepSeek-Balance.sgmodule
+```
+
+</details>
+
+---
+
+## 仓库结构
 
 | 目录 | 说明 |
-| --- | --- |
-| [`profiles/`](./profiles/README.md) | Surge iOS / macOS 默认配置模板（独立配置、内置日常策略组与分流规则） |
-| [`rules/`](./rules/README.md) | 常用服务分流规则（`RULE-SET` / `DOMAIN-SET`）、`rules/ip/` 裸 IP/ASN 兜底规则、以及自玩手游规则 |
-| [`icons/`](./icons/icons.json) | 50 个 App 官方图标（统一 512×512 PNG）及 Surge 图标合集订阅清单 `icons.json` |
-| [`modules/`](./modules/README.md) | 7 个 Surge 面板与监控 `.sgmodule` 模块 |
-| [`scripts/`](./scripts/) | 面板模块对应的 8 个 `.js` 脚本 |
+| :--- | :--- |
+| [`profiles/`](./profiles/README.md) | Surge iOS / macOS 独立默认配置模板 |
+| [`rules/`](./rules/README.md) | 分流规则集（`DOMAIN-SET` / `RULE-SET` / `rules/ip/`）与排版规范 [`AGENTS.md`](./rules/AGENTS.md) |
+| [`icons/`](./icons/) | 统一 `512×512` 策略组 App 图标及 [`icons.json`](./icons/icons.json) 订阅清单 |
+| [`modules/`](./modules/README.md) | Surge iOS 面板诊断与监控模块 |
+| [`scripts/`](./scripts/) | 面板模块配套的 `.js` 脚本 |
 | [`tools/`](./tools/) | 规则转换辅助脚本（`convert_china_domainset.py`） |
-
----
-
-## 一、规则合集（`rules/`）
-
-完整规则列表与格式说明（哪些需用 `DOMAIN-SET`、哪些需用 `RULE-SET`）请查看 [`rules/README.md`](./rules/README.md)；规则统一排版与维护规范见 [`rules/AGENTS.md`](./rules/AGENTS.md)。
-
-> **使用提示**：`Amazon.list`、`Google.list`、`Microsoft.list`、`Youtube.list`（以及保留的 `ChinaDomainSet.list`）为 **`DOMAIN-SET`** 格式；其余 `.list` 文件均为 **`RULE-SET`** 格式。部分服务的裸 IP / ASN 规则已拆至 `rules/ip/` 目录，建议放在域名规则之后并配合 `no-resolve` 使用。
-
-### 自玩手游专项规则（`RULE-SET`）
-
-| 游戏名称 | 订阅链接 |
-| --- | --- |
-| ネコぱら セカイコネクト（NekoparaSekaiConnect） | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/NekoparaSekaiConnect.list` |
-| ステラソラ（StellaSoraJP） | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/StellaSoraJP.list` |
-| ドラゴンクエストスマッシュグロウ（DoragonKuesuto） | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/DoragonKuesuto.list` |
-| レリオン：NPCたちの生存記（RELLION-NPC-Survival） | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/RELLION-NPC-Survival.list` |
-| Dragon Village 3 | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/DragonVillage3.list` |
-| メメントモリ（MementoMori: AFKRPG） | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/MementoMori.list` |
-| ドットアビス（Dottoabisu） | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/Dottoabisu.list` |
-| 無職転生 〜異世界行ったら本気だす〜 【クロエコ】（Kuroeko） | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/Kuroeko.list` |
-
----
-
-## 二、图标合集（`icons/`）
-
-图标均来源于对应 App 官方 Icon，尺寸统一为 `512×512`（PNG），目前在 Surge 中测试正常，其他代理客户端未逐一验证。
-
-- **图标合集订阅链接**：  
-  `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/icons/icons.json`
-
----
-
-## 三、面板与监控模块（`modules/`）
-
-更多说明见 [`modules/README.md`](./modules/README.md)。
-
-| 模块 | 说明 | 订阅链接 |
-| --- | --- | --- |
-| DNS 诊断与缓存维护 | 测试 AliDNS / DNSPod DoH 延迟并支持一键清理 DNS 缓存 | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/DNS-Status-Cache-Maintenance.sgmodule` |
-| FINAL 命中监控 | 查看最近命中 `FINAL` 的请求，辅助排查遗漏规则 | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/FINAL-Leak-Monitor.sgmodule` |
-| Proxy 节点测速 | 测试指定策略组当前出口的延迟与上传/下载速度 | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/Proxy-SpeedTest.sgmodule` |
-| 流媒体解锁检测 | 检测指定策略组当前节点的 Netflix / Disney+ / YouTube / Prime Video 解锁情况 | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/Stream-Group-Unlock.sgmodule` |
-| 网络出口质量检测 | 显示本地直连 IP、代理出口 IP、地理位置与延迟 | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/proxy-ip.sgmodule` |
-| 请求失败监控 | 扫描最近请求中的网络失败、超时、DNS 失败与 HTTP 5xx | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/Request-Failure-Monitor.sgmodule` |
-| DeepSeek 余额显示 | 面板显示 DeepSeek API 余额，支持定时低余额提醒 | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/DeepSeek-Balance.sgmodule` |
-
----
-
-## 四、默认配置模板（`profiles/`）
-
-提供适用于 Surge iOS / macOS 的独立默认配置模板，内置常用策略组与本仓库 GitHub Raw 日常分流规则，导入后在 `[Proxy Group]` 的 `订阅源` 中填入订阅链接即可使用。详细说明见 [`profiles/README.md`](./profiles/README.md)。
-
-| 平台 | 配置文件 | 直接导入 / Raw 链接 |
-| --- | --- | --- |
-| Surge iOS / iPadOS | [`profiles/Surge-iOS.conf`](./profiles/Surge-iOS.conf) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/profiles/Surge-iOS.conf` |
-| Surge macOS | [`profiles/Surge-macOS.conf`](./profiles/Surge-macOS.conf) | `https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/profiles/Surge-macOS.conf` |
