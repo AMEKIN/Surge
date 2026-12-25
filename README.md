@@ -1,5 +1,7 @@
 # Surge Ruleset, Profiles & Utilities
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
+
 面向 **Surge（iOS / macOS / tvOS）** 的分流规则集、开箱默认配置模板、策略组 App 图标库与 iOS 面板诊断模块合集。
 
 所有规则基于日常抓包持续维护，按 `DOMAIN-SET`、`RULE-SET` 与 `rules/ip/` 清晰分层；可整套导入快速落地，也可按需单独引入任意规则、图标或诊断模块。
@@ -142,3 +144,14 @@ https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/modules/DeepSeek-
 | [`modules/`](./modules/README.md) | Surge iOS 面板诊断与监控模块 |
 | [`scripts/`](./scripts/) | 面板模块配套的 `.js` 脚本 |
 | [`tools/`](./tools/) | 规则转换辅助脚本（`convert_china_domainset.py`） |
+| [`LICENSE`](./LICENSE) | 许可协议全文（`MITNC-1.1`，`LicenseRef-MITNC-1.1`） |
+
+---
+
+## 许可协议与版权声明
+
+本仓库的原创内容（包括 `profiles/` 配置模板、`modules/` 诊断模块、`scripts/` 与 `tools/` 脚本、文档，以及由本人维护整理的分流规则汇编）采用 **[MIT + No Capture License (`MITNC-1.1`)](./LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`，源码可用协议，非 OSI 开源）。
+
+- **`NC` 表示 No Capture（反俘获），并非 NonCommercial**：对未被排除的所有个人、研究者与企业，商业使用、修改、分发与再许可均 100% 免费允许；同时依据欧盟指令 2019/790 第 4(3) 条及全球等效法律明确保留文本与数据挖掘（TDM）权利。
+- **第三方 App 图标例外（`icons/`）**：`icons/*.png` 所收录的第三方应用图标与商标版权归各自原厂权利人所有，仅作个人代理策略组视觉标识用途，**不适用本仓库的 `MITNC-1.1` 许可协议**。如涉及权利异议，请联系移除。
+- **上游参考数据归属**：部分规则条目参考了 [`v2fly/domain-list-community`](https://github.com/v2fly/domain-list-community)（MIT License）及 Cloudflare / Telegram 官方公开 CIDR，相关上游来源的原始版权与许可条款保持不变。

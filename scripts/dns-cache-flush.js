@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Surge Panel：DNS 缓存清理 V4
 // 点击面板右侧刷新后，调用 Surge 内置 DNS 缓存清理接口。
 

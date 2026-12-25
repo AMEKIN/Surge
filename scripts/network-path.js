@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Surge Panel：网络出口检测（快速紧凑 IP / ISP 版）
 // 展示：路径 / 当前节点 / 直连 IP+服务商 / 代理 IP+服务商 / 代理网络质量
 

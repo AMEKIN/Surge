@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """将 rules/China.list 转换为符合方案 A 规范的 ChinaDomainSet.list 与 ChinaKeyword.list。"""
 from datetime import date
 from pathlib import Path

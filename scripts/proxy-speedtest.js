@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Surge Panel: Proxy Speed Test V5
 // 固定 10 秒 Cloudflare 测速。
 // 使用 WebView 引擎，所有请求串行执行，降低 Surge 引擎内存压力。

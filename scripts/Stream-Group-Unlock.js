@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Surge Panel：流媒体解锁检测
 // 功能：
 // 1. 自动识别或手动指定 Netflix / Disney+ / YouTube 策略组

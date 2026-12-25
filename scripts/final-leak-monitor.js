@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Surge Panel：FINAL 命中监控 V1
 // 手动读取最近请求，找出实际匹配到 FINAL 规则的项目。
 

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Surge Panel: Request Failure Monitor V2
 // 手动扫描最近请求中的网络失败、超时与 HTTP 5xx。
 // 默认排除 REJECT 与 HTTP 4xx，避免广告拦截和普通 404 造成噪声。

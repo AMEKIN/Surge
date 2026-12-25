@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Surge Panel：DNS 状态 V4
 // 点击面板右侧刷新后，对 AliDNS 与 DNSPod 发起真实 DoH 查询。
 
